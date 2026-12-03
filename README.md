@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution?style=flat-square&logo=github)](https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/stargazers) ![Resources](https://img.shields.io/badge/Resources-138-2563EB?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-16A34A?style=flat-square)](CONTRIBUTING.md)
 
-A companion academic resource for the survey below, covering **efficient execution, trustworthy assurance, and cross-layer coordination** in VLA, WAM, and related embodied systems. The literature is organized according to the survey’s four-layer system framework.
+A curated literature catalog on **efficient and trustworthy embodied AI**, covering vision-language-action (VLA) models and world-action models (WAMs). The survey's four-layer framework connects [efficient inference and deployment](#efficiency-tradeoffs), [runtime assurance and safety verification](#runtime-systems), and [closed-loop evaluation and benchmarks](#evaluation-and-benchmarks).
 
 📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation)
 

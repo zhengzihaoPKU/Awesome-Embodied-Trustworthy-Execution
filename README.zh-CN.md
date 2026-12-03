@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution?style=flat-square&logo=github)](https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/stargazers) ![Resources](https://img.shields.io/badge/Resources-138-2563EB?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-16A34A?style=flat-square)](CONTRIBUTING.md)
 
-本仓库是配套综述的学术资源库，收录 VLA、WAM 及相关具身系统中关于 **高效执行、可信保障与跨层协同** 的研究，并依据综述提出的四层系统框架对文献进行逻辑组织。
+本仓库汇总**高效与可信具身智能**研究，涵盖视觉–语言–动作（VLA）模型和世界–动作模型（WAM）。文献依照综述的四层系统框架组织，重点关注[高效推理与部署](#efficiency-tradeoffs)、[运行时保障与安全验证](#runtime-systems)和[闭环评测与基准](#evaluation-and-benchmarks)。
 
 📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation)
 
