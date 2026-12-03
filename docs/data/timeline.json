@@ -1,0 +1,170 @@
+[
+  {
+    "id": "P048",
+    "label": "SayPlan",
+    "year": 2023,
+    "layer": "1"
+  },
+  {
+    "id": "P049",
+    "label": "KnowNo",
+    "year": 2023,
+    "layer": "1"
+  },
+  {
+    "id": "P039",
+    "label": "FOREWARN",
+    "year": 2025,
+    "layer": "1"
+  },
+  {
+    "id": "P046",
+    "label": "SafeVLA",
+    "year": 2025,
+    "layer": "1"
+  },
+  {
+    "id": "P019",
+    "label": "LIBERO-Plus",
+    "year": 2025,
+    "layer": "1"
+  },
+  {
+    "id": "P042",
+    "label": "StableVLA",
+    "year": 2026,
+    "layer": "1"
+  },
+  {
+    "id": "P045",
+    "label": "VLAQuantBench",
+    "year": 2026,
+    "layer": "1"
+  },
+  {
+    "id": "P059",
+    "label": "ROSRV",
+    "year": 2014,
+    "layer": "2"
+  },
+  {
+    "id": "P060",
+    "label": "ROS-Defender",
+    "year": 2019,
+    "layer": "2"
+  },
+  {
+    "id": "P052",
+    "label": "Secure ROS2",
+    "year": 2022,
+    "layer": "2"
+  },
+  {
+    "id": "P056",
+    "label": "Real-Time Action Chunking",
+    "year": 2025,
+    "layer": "2"
+  },
+  {
+    "id": "P057",
+    "label": "Don’t Run with Scissors",
+    "year": 2025,
+    "layer": "2"
+  },
+  {
+    "id": "P050",
+    "label": "RoboMonkey",
+    "year": 2025,
+    "layer": "2"
+  },
+  {
+    "id": "P065",
+    "label": "Pre-VLA",
+    "year": 2026,
+    "layer": "2"
+  },
+  {
+    "id": "P076",
+    "label": "Graviton",
+    "year": 2018,
+    "layer": "3"
+  },
+  {
+    "id": "P075",
+    "label": "SAGE",
+    "year": 2023,
+    "layer": "3"
+  },
+  {
+    "id": "P077",
+    "label": "ALBERTA",
+    "year": 2024,
+    "layer": "3"
+  },
+  {
+    "id": "P064",
+    "label": "SAVE",
+    "year": 2025,
+    "layer": "3"
+  },
+  {
+    "id": "P091",
+    "label": "DaDu-Corki",
+    "year": 2025,
+    "layer": "3"
+  },
+  {
+    "id": "P068",
+    "label": "NVIDIA Halos",
+    "year": 2026,
+    "layer": "3"
+  },
+  {
+    "id": "P087",
+    "label": "FlashRT-PAI",
+    "year": 2026,
+    "layer": "3"
+  },
+  {
+    "id": "P126",
+    "label": "CBF-QP",
+    "year": 2017,
+    "layer": "4"
+  },
+  {
+    "id": "P115",
+    "label": "Tactile Slip Prediction",
+    "year": 2022,
+    "layer": "4"
+  },
+  {
+    "id": "P096",
+    "label": "THE COLOSSEUM",
+    "year": 2024,
+    "layer": "4"
+  },
+  {
+    "id": "P124",
+    "label": "AHA",
+    "year": 2024,
+    "layer": "4"
+  },
+  {
+    "id": "P119",
+    "label": "SAFE",
+    "year": 2025,
+    "layer": "4"
+  },
+  {
+    "id": "P122",
+    "label": "Foresight",
+    "year": 2026,
+    "layer": "4"
+  },
+  {
+    "id": "P135",
+    "label": "CycleVLA",
+    "year": 2026,
+    "layer": "4"
+  }
+]
