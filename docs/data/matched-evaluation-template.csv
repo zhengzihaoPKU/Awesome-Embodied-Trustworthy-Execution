@@ -1,0 +1,3 @@
+pair_id,configuration,task_id,disturbance_case,target_risk_coverage,required_safety_margin,handoff_deadline_rule,common_time_limit_s,outcome,elapsed_episode_time_s,safety_violations,handoffs_scheduled,handoffs_missed,missed_detections,missed_intervention_windows,retries,detection_to_resumption_s,online_assurance_work,trace_reference
+,fixed,,,,,,,,,,,,,,,,,
+,on-demand,,,,,,,,,,,,,,,,,

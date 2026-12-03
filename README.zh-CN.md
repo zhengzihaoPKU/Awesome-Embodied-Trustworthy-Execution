@@ -8,7 +8,9 @@
 
 本仓库汇总**高效与可信具身智能**研究，涵盖视觉–语言–动作（VLA）模型和世界–动作模型（WAM）。文献依照综述的四层系统框架组织，重点关注[高效推理与部署](#efficiency-tradeoffs)、[运行时保障与安全验证](#runtime-systems)和[闭环评测与基准](#evaluation-and-benchmarks)。
 
-📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation) · [综述主页](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [作者稿 PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [综述主页](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+
+[研究问题索引](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/research-guide.html)把模型压缩、实时与边缘推理、软硬件协同、机器人安全、世界模型、故障恢复和闭环评测中的问题对应到综述的具体章节和图表。
 
 👥 维护者：[郑子豪](https://github.com/zhengzihaoPKU) · [曹航语](https://github.com/i6bimua) · [毛郅皓](https://github.com/lusunn111) · [尹皓然](https://github.com/Snape-arch) · [伍熙畅](https://github.com/wuxichang) · [黄惠](https://github.com/huih99061-source) · [喻冠元](https://github.com/R0sent)
 

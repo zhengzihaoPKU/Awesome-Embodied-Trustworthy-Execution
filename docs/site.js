@@ -42,17 +42,6 @@ const copy = document.querySelector('#copy-bib');
 const copyStatus = document.querySelector('#copy-status');
 let resetCopy;
 
-fetch('data/survey.bib')
-  .then(response => {
-    if (!response.ok) throw new Error(`Citation could not be loaded (${response.status})`);
-    return response.text();
-  })
-  .then(contents => {
-    bibtex.textContent = contents.trim();
-    copy.disabled = false;
-  })
-  .catch(() => { bibtex.textContent = 'Citation unavailable. See the DOI link above.'; });
-
 copy.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(bibtex.textContent);

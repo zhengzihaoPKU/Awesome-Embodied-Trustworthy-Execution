@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLA Deployment Benchmarks and Matched Evaluation | Embodied AI Execution</title>
+  <meta name="description" content="Compare 14 VLA evaluation resources across inference latency, quantization, runtime assurance, safety, and failure recovery.">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/evaluation.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#route"></use></svg></span> Embodied AI Execution</a>
+      <a class="text-link" href="index.html#cite"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#quote"></use></svg> Cite the survey</a>
+    </div>
+  </header>
+  <main class="wrap section benchmark-page" id="main">
+    <div class="benchmark-intro">
+      <p class="kicker">Closed-loop VLA evaluation</p>
+      <h1>VLA Deployment Benchmarks and Matched Evaluation</h1>
+      <p>Use this comparison to choose evidence for VLA inference, quantization, runtime assurance, safety, or failure recovery. It expands Table 9 of <a href="https://www.preprints.org/manuscript/202612.0221">Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey</a>.</p>
+      <a class="button" href="https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/blob/master/data/vla-deployment-benchmarks.csv"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#download"></use></svg> CSV on GitHub</a>
+      <a class="button" href="#benchmark-heading"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#table-2"></use></svg> Compare 14 resources</a>
+      <a class="button" href="research-guide.html#evaluation-and-taxonomy"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#book-open"></use></svg> Research questions</a>
+    </div>
+
+    <section class="benchmark-protocol" id="matched-comparison" aria-labelledby="protocol-title">
+      <span class="evidence-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#list-checks"></use></svg></span>
+      <h2 id="protocol-title">Matched-assurance protocol</h2>
+      <p>Section IX of the survey proposes comparing fixed and on-demand execution under the same target risk coverage, safety margins, and action handoff deadlines.</p>
+      <ol>
+        <li><strong>Match the conditions.</strong> Use the same risk exposure, safety margins, and handoff requirements.</li>
+        <li><strong>Align traces.</strong> Record observation, evidence availability, verification, and action release on a shared time base.</li>
+        <li><strong>Measure the outcome.</strong> Report violations, missed handoffs, retries, and task completion time including recovery.</li>
+      </ol>
+      <p class="protocol-result"><strong>Primary outcome.</strong> Fraction of episodes completed within all stated safety constraints before the same time limit. Report elapsed time for every episode, including incomplete and aborted runs, alongside violations and recovery.</p>
+      <div class="evaluation-entry">
+        <div><strong>Matched evaluation worksheet</strong><p>Record paired runs and keep the shared assurance requirements next to the measured outcomes.</p></div>
+        <a class="button" href="data/matched-evaluation-template.csv" download><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#download"></use></svg> Download blank CSV</a>
+      </div>
+      <p class="benchmark-source"><a href="data/survey-author-manuscript.pdf#page=22">Section IX-B–C and Fig. 9 in the author PDF <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#arrow-up-right"></use></svg></a> · <a href="https://www.preprints.org/manuscript/202612.0221">Preprint record</a> · <a href="index.html#cite">BibTeX</a></p>
+    </section>
+
+    <section class="benchmark-comparison" aria-labelledby="benchmark-heading">
+      <h2 id="benchmark-heading">What each benchmark reports</h2>
+      <p>Each row links to the primary source. The final column identifies additional measurements for cross-layer deployment claims.</p>
+      <div class="benchmark-scroll" role="region" aria-labelledby="benchmark-heading" tabindex="0">
+        <!-- Rows are rendered from data/vla-deployment-benchmarks.csv in the repository. -->
+        <table class="benchmark-table">
+          <thead><tr><th scope="col">Resource</th><th scope="col">Type</th><th scope="col">Evaluation setting</th><th scope="col">What the evidence covers</th><th scope="col">What to add for a deployment claim</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2602.18397">VLA-Perf</a></th><td>Inference profiling study</td><td>Model and serving experiments across on-device, edge, and cloud settings.</td><td>Inference bottlenecks and how hardware, networking, and architecture affect end-to-end latency.</td><td>To support a claim about task speed, pair a timing profile with complete robot episodes.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2611.03103">VLALagBench</a></th><td>Latency sensitivity benchmark</td><td>Robotic manipulation with varied target speeds, inference latency, execution modes, and policies.</td><td>How inference latency affects task success through stale observations and robot idle time.</td><td>For an evaluation of runtime assurance, also time safety checks and record missed action handoffs.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2609.25376">VLAQuantBench</a></th><td>Quantization benchmark</td><td>Fixed-input comparisons, LIBERO closed-loop rollouts, and hardware and physical-robot measurements.</td><td>Quantization-induced deviations, task success under different precision recipes, and kernel and execution cost.</td><td>Measure verification, configuration switching, and recovery overhead under matched assurance requirements.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2510.13626">LIBERO-Plus</a></th><td>Observation robustness benchmark</td><td>LIBERO manipulation under controlled changes to observations and environments.</td><td>Task robustness across controlled shifts.</td><td>Measure monitor lead time and protection cost under the same disturbances.</td></tr>
+            <tr><th scope="row"><a href="https://www.roboticsproceedings.org/rss20/p133.html">COLOSSEUM</a></th><td>Manipulation generalization benchmark</td><td>Robot manipulation under controlled environmental perturbations.</td><td>Task performance across environmental variations.</td><td>Compare interventions at matched disturbance severity and report their timing and cost.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2602.17659">LIBERO-CF</a></th><td>Instruction grounding benchmark</td><td>Counterfactual instructions in visually similar manipulation settings.</td><td>Whether robot actions follow the instruction when visual priors favor a different behavior.</td><td>Measure verification cost, action release timing, and downstream physical outcomes.</td></tr>
+            <tr><th scope="row"><a href="https://proceedings.mlr.press/v267/yang25f.html">EmbodiedBench</a></th><td>Embodied planning and control benchmark</td><td>Vision-driven embodied tasks across high-level and low-level action interfaces.</td><td>Task performance across embodied planning and control settings.</td><td>Track verification cost, downstream release timing, and physical results where relevant.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2504.14650">SafePlan-Bench</a></th><td>Task-planning safety benchmark</td><td>LLM-based embodied planning with process and terminal safety constraints.</td><td>Plan adherence to constraints during execution and at the terminal state.</td><td>Track joint inference and assurance cost alongside constraint satisfaction and task completion.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2512.22539">VLA-Arena</a></th><td>Manipulation and safety benchmark</td><td>Simulated manipulation tasks varying in safety constraints, distractors, extrapolation, and horizon.</td><td>Task outcomes and safety costs for selected policies across task types and difficulty levels.</td><td>Link joint inference and assurance cost to task completion and safety constraints.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2608.05313">FailBench</a></th><td>Physical failure severity benchmark</td><td>Robot manipulation failures assessed with physics-based scenarios.</td><td>Failure severity and collision outcomes.</td><td>Report warning lead time, feasible interventions, and response cost.</td></tr>
+            <tr><th scope="row"><a href="https://proceedings.mlr.press/v306/yan26r.html">VLA-FixBench / FaultEval</a></th><td>Diagnosis and recovery benchmark</td><td>Annotated fault cases with static, dynamic, and real-robot evaluation.</td><td>Diagnosis of perception, planning, and control faults and targeted closed-loop repair.</td><td>Report restored prerequisites, detection-to-resumption time, and compute and motion costs.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2609.22591">REBOOT</a></th><td>Recovery dataset and benchmark</td><td>Precision assembly with expert demonstrations and recovery trajectories.</td><td>Whether a policy completes individual assembly phases after faults encountered during rollouts.</td><td>Report restored prerequisites, detection-to-resumption time, and compute and motion costs.</td></tr>
+            <tr><th scope="row"><a href="https://arxiv.org/abs/2606.08881">SO-101 Failure and Recovery Benchmark</a></th><td>Physical-robot benchmark</td><td>Multi-stage manipulation on the low-cost SO-101 arm.</td><td>Failure patterns across policies, including semantic and execution failures and recovery behavior.</td><td>For a cross-platform claim, repeat the comparison on the target platform under matched conditions.</td></tr>
+            <tr><th scope="row"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13469403/">ROEP</a></th><td>Deployment evaluation protocol</td><td>Controlled LIBERO Goal and Object evaluation of VLA manipulation policies.</td><td>Runtime-interface fidelity, perturbation response, repeatability, and the scope of recovery and shielding evidence.</td><td>For physical deployment, pair simulated evidence with real-robot timing and recovery traces.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

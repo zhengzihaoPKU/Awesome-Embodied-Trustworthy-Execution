@@ -8,7 +8,9 @@
 
 A curated literature catalog on **efficient and trustworthy embodied AI**, covering vision-language-action (VLA) models and world-action models (WAMs). The survey's four-layer framework connects [efficient inference and deployment](#efficiency-tradeoffs), [runtime assurance and safety verification](#runtime-systems), and [closed-loop evaluation and benchmarks](#evaluation-and-benchmarks).
 
-📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation) · [Project website](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [Author PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [Project website](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+
+The [research guide](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/research-guide.html) maps questions about model compression, real-time and edge inference, hardware co-design, robot safety, world models, failure recovery, and closed-loop benchmarking to the relevant survey sections and figures.
 
 👥 Maintainers: [Zihao Zheng](https://github.com/zhengzihaoPKU) · [Hangyu Cao](https://github.com/i6bimua) · [Zhihao Mao](https://github.com/lusunn111) · [Haoran Yin](https://github.com/Snape-arch) · [Xichang Wu](https://github.com/wuxichang) · [Hui Huang](https://github.com/huih99061-source) · [Guanyuan Yu](https://github.com/R0sent)
 
