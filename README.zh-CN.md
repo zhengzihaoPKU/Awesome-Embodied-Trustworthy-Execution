@@ -8,7 +8,7 @@
 
 本仓库是配套综述的学术资源库，收录 VLA、WAM 及相关具身系统中关于 **高效执行、可信保障与跨层协同** 的研究，并依据综述提出的四层系统框架对文献进行逻辑组织。
 
-📄 **配套综述：** *Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Survey under System-Perspective*.
+📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation)
 
 👥 维护者：[郑子豪](https://github.com/zhengzihaoPKU) · [曹航语](https://github.com/i6bimua) · [毛郅皓](https://github.com/lusunn111) · [尹皓然](https://github.com/Snape-arch) · [伍熙畅](https://github.com/wuxichang) · [黄惠](https://github.com/huih99061-source) · [喻冠元](https://github.com/R0sent)
 
@@ -726,6 +726,25 @@
 
 <a id="citation"></a>
 ## 📝 引用
+
+<a id="survey-citation"></a>
+### 综述论文引用
+
+```bibtex
+@misc{zheng2026efficient,
+  title        = {Efficient and Trustworthy Execution of Embodied {AI}: A Cross-Layer Systems Survey},
+  author       = {Zihao Zheng and Hangyu Cao and Zhihao Mao and Zhehan You and Haoran Yin and
+                  Xichang Wu and Hui Huang and Guanyuan Yu and Quanyou Li and Qichao Ma and
+                  Chenyue Li and Ziyun Zhang and Yulong Han and Zhaobo Zhang and Yunfan Yang and
+                  Xiaochang Zhang and Hao Ding and Ling Liang and Yuanchun Li and Guojie Luo and
+                  Donggang Cao and Xuanzhe Liu and Hong Mei and Xiang Chen},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Preprints.org},
+  doi          = {10.20944/preprints202612.0221.v1},
+  url          = {https://www.preprints.org/manuscript/202612.0221}
+}
+```
 
 ### GitHub 资源库引用
 

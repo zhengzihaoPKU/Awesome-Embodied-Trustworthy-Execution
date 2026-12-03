@@ -8,7 +8,7 @@
 
 A companion academic resource for the survey below, covering **efficient execution, trustworthy assurance, and cross-layer coordination** in VLA, WAM, and related embodied systems. The literature is organized according to the survey’s four-layer system framework.
 
-📄 **Companion survey:** *Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Survey under System-Perspective*.
+📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [PDF](https://www.preprints.org/frontend/manuscript/1c0d1f2a80374c1097c0fe37d7a5d61c/download_pub) · [BibTeX](#survey-citation)
 
 👥 Maintainers: [Zihao Zheng](https://github.com/zhengzihaoPKU) · [Hangyu Cao](https://github.com/i6bimua) · [Zhihao Mao](https://github.com/lusunn111) · [Haoran Yin](https://github.com/Snape-arch) · [Xichang Wu](https://github.com/wuxichang) · [Hui Huang](https://github.com/huih99061-source) · [Guanyuan Yu](https://github.com/R0sent)
 
@@ -726,6 +726,25 @@ Issues and pull requests are welcome for official resources, metadata correction
 
 <a id="citation"></a>
 ## 📝 Citation
+
+<a id="survey-citation"></a>
+### Survey Paper Citation
+
+```bibtex
+@misc{zheng2026efficient,
+  title        = {Efficient and Trustworthy Execution of Embodied {AI}: A Cross-Layer Systems Survey},
+  author       = {Zihao Zheng and Hangyu Cao and Zhihao Mao and Zhehan You and Haoran Yin and
+                  Xichang Wu and Hui Huang and Guanyuan Yu and Quanyou Li and Qichao Ma and
+                  Chenyue Li and Ziyun Zhang and Yulong Han and Zhaobo Zhang and Yunfan Yang and
+                  Xiaochang Zhang and Hao Ding and Ling Liang and Yuanchun Li and Guojie Luo and
+                  Donggang Cao and Xuanzhe Liu and Hong Mei and Xiang Chen},
+  year         = {2026},
+  month        = dec,
+  howpublished = {Preprints.org},
+  doi          = {10.20944/preprints202612.0221.v1},
+  url          = {https://www.preprints.org/manuscript/202612.0221}
+}
+```
 
 ### GitHub Repository Citation
 
