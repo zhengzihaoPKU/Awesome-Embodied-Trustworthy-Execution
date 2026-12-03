@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A cross-layer systems survey of efficient and trustworthy embodied AI execution, with an interactive literature catalog.">
+  <meta name="citation_title" content="Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey">
+  <meta name="citation_doi" content="10.20944/preprints202612.0221.v1">
+  <meta name="citation_publication_date" content="2026/12/02">
+  <meta name="theme-color" content="#fbf8f6">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/">
+  <title>Efficient and Trustworthy Execution of Embodied AI</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="library.css">
+  <link rel="stylesheet" href="timeline.css">
+  <script src="site.js" defer></script>
+  <script src="timeline.js" defer></script>
+  <script src="library.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">↻</span> Embodied AI Execution</a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#framework">Framework</a>
+        <a href="#layers">System layers</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#literature">Literature</a>
+        <a href="#cite">Citation</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <p class="kicker preprint"><span></span> Systems Survey <span class="separator" aria-hidden="true">/</span> December 2026</p>
+        <h1 id="title">Efficient and Trustworthy<br class="hero-break"> Execution of Embodied AI</h1>
+        <p class="subtitle">A Cross-Layer Systems Survey</p>
+        <div class="authors" aria-label="Authors">
+          <span class="author">Zihao Zheng<sup>1,†</sup></span>
+          <span class="author">Hangyu Cao<sup>1,†</sup></span>
+          <span class="author">Zhihao Mao<sup>1</sup></span>
+          <span class="author">Zhehan You<sup>1</sup></span>
+          <span class="author">Haoran Yin<sup>4</sup></span>
+          <span class="author">Xichang Wu<sup>5</sup></span>
+          <span class="author">Hui Huang<sup>5</sup></span>
+          <span class="author">Guanyuan Yu<sup>4</sup></span>
+          <span class="author">Quanyou Li<sup>1</sup></span>
+          <span class="author">Qichao Ma<sup>1</sup></span>
+          <span class="author">Chenyue Li<sup>1</sup></span>
+          <span class="author">Ziyun Zhang<sup>1</sup></span>
+          <span class="author">Yulong Han<sup>1</sup></span>
+          <span class="author">Zhaobo Zhang<sup>7</sup></span>
+          <span class="author">Yunfan Yang<sup>1</sup></span>
+          <span class="author">Xiaochang Zhang<sup>3</sup></span>
+          <span class="author">Hao Ding<sup>6</sup></span>
+          <span class="author">Ling Liang<sup>1</sup></span>
+          <span class="author">Yuanchun Li<sup>2</sup></span>
+          <span class="author">Guojie Luo<sup>1</sup></span>
+          <span class="author">Donggang Cao<sup>1</sup></span>
+          <span class="author">Xuanzhe Liu<sup>1</sup></span>
+          <span class="author">Hong Mei<sup>1</sup></span>
+          <span class="author">Xiang Chen<sup>1,*</sup></span>
+        </div>
+        <div class="affiliations" aria-label="Author affiliations">
+          <span><sup>1</sup> Peking University, China</span>
+          <span><sup>2</sup> Tsinghua University, China</span>
+          <span><sup>3</sup> Shanghai Jiaotong University, China</span>
+          <span><sup>4</sup> South China University of Technology, China</span>
+          <span><sup>5</sup> Beijing Jiaotong University, China</span>
+          <span><sup>6</sup> Unigroup Guoxin Microelectronics Co., Ltd., China</span>
+          <span><sup>7</sup> Advanced Institute of Information Technology (AIIT), Peking University, China</span>
+        </div>
+        <p class="author-notes"><span><sup>†</sup> Equal contribution.</span> <span><sup>*</sup> Correspondence: <a href="mailto:xiang.chen@pku.edu.cn">Xiang Chen</a>.</span></p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://www.preprints.org/manuscript/202612.0221">Read the paper <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#literature">Browse literature <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#cite">BibTeX</a>
+        </div>
+        <!-- INSTITUTIONS START -->
+        <div class="institution-logos" aria-label="Author institutions">
+          <div class="institution-row institution-universities">
+            <a href="https://www.pku.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Peking University, China"><img src="assets/institutions/pku.png" alt=""><span>PKU</span></a>
+            <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Tsinghua University, China"><img src="assets/institutions/tsinghua.png" alt=""><span>Tsinghua</span></a>
+            <a href="https://www.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Shanghai Jiaotong University, China"><img src="assets/institutions/sjtu.png" alt=""><span>SJTU</span></a>
+            <a href="https://www.scut.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="South China University of Technology, China"><img src="assets/institutions/scut.png" alt=""><span>SCUT</span></a>
+            <a href="https://www.bjtu.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Beijing Jiaotong University, China"><img src="assets/institutions/bjtu.png" alt=""><span>BJTU</span></a>
+          </div>
+          <div class="institution-row institution-partners">
+            <a href="https://www.gosinoic.com/" target="_blank" rel="noopener noreferrer" aria-label="Unigroup Guoxin Microelectronics Co., Ltd., China"><img src="assets/institutions/guoxin.png" alt=""><span>Guoxin Micro</span></a>
+            <a href="https://www.aiit.org.cn/" target="_blank" rel="noopener noreferrer" aria-label="Advanced Institute of Information Technology (AIIT), Peking University, China"><img src="assets/institutions/aiit.png" alt=""><span>PKU AIIT</span></a>
+          </div>
+        </div>
+        <!-- INSTITUTIONS END -->
+        <figure class="hero-figure" id="execution-loop">
+          <button type="button" class="figure-zoom" aria-label="Enlarge the trustworthy execution loop">
+            <img src="assets/figures/survey-system-v1.png" width="2148" height="1583" alt="Four layers connect model proposals, runtime release, hardware execution, and physical feedback in a closed loop.">
+          </button>
+          <figcaption>Figure 2. Four-layer trustworthiness-driven execution loop for embodied AI. <button class="figure-link" type="button">Enlarge figure ↗</button></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="framework" aria-labelledby="framework-title">
+      <div class="split-heading">
+        <div>
+          <p class="kicker">The cross-layer framework</p>
+          <h2 id="framework-title">From an action proposal<br> to a physical outcome.</h2>
+        </div>
+        <p>We follow an action segment through the execution loop. At each interface, the system needs evidence about where the data came from, whether computation preserved it, whether it is still current, and whether the resulting action is suitable.</p>
+      </div>
+      <div class="properties" aria-label="Four execution properties">
+        <div><strong>Source</strong><span>Where did the input or state come from?</span></div>
+        <div><strong>Fidelity</strong><span>Did computation preserve what the action needs?</span></div>
+        <div><strong>Currency</strong><span>Is the information still valid at handoff?</span></div>
+        <div><strong>Suitability</strong><span>Does the action satisfy task and safety constraints?</span></div>
+      </div>
+      <a class="text-link framework-link" href="#execution-loop">See the four-layer execution loop ↑</a>
+    </section>
+
+    <div class="section-band" id="layers">
+      <section class="wrap section layer-intro" aria-labelledby="layers-title">
+        <p class="kicker">The execution stack</p>
+        <h2 id="layers-title">Four layers, one closed loop.</h2>
+        <div class="layer-path" aria-label="Explore the four system layers">
+          <a href="#model" class="color-model"><span>Model software</span><small>Propose candidate actions</small></a>
+          <a href="#runtime" class="color-runtime"><span>Runtime systems</span><small>Schedule work and release actions</small></a>
+          <a href="#hardware" class="color-hardware"><span>Computing hardware</span><small>Execute workloads and report device state</small></a>
+          <a href="#physical" class="color-physical"><span>Physical execution</span><small>Realize motion and return feedback</small></a>
+        </div>
+      </section>
+    </div>
+<section class="section wrap layer" id="model" aria-labelledby="model-title">
+  <p class="kicker">Risk assessment and behavioral assurance</p>
+  <h2 id="model-title">Model Software</h2>
+  <p class="section-lede">Model software turns observations and task requirements into action proposals. It also supplies evidence about the information, computation, and predicted consequences that support those proposals.</p>
+  <figure class="figure">
+    <button type="button" class="figure-zoom" aria-label="Enlarge the model assurance figure"><img src="assets/figures/survey-model-v1.png" width="2290" height="1325" loading="lazy" alt="Three sites for model assurance within action generation: inputs and representations, numerical computation, and proposed behavior."></button>
+    <figcaption>Figure 5. Model assurance along a shared action-generation path. The lower strip identifies what evidence the model passes to runtime.</figcaption>
+  </figure>
+  <div class="layer-notes">
+    <div>
+      <h3>Locate the source of uncertainty</h3>
+      <p>Unreliable observations, numerical deviations, and a mismatch with task requirements affect different parts of action generation. Each calls for evidence tied to the affected input, computation, or proposal.</p>
+    </div>
+    <div>
+      <h3>Carry the assessment into runtime</h3>
+      <p>Input repair and calibration can strengthen the deployed policy. Candidate scores and failure predictions can inform runtime decisions about checking or regenerating the next action segment.</p>
+    </div>
+  </div>
+  <a class="text-link" href="#literature?layer=1">Browse model software literature →</a>
+</section>
+
+<section class="section wrap layer" id="runtime" aria-labelledby="runtime-title">
+  <p class="kicker">Execution adaptation and assurance</p>
+  <h2 id="runtime-title">Runtime Systems</h2>
+  <p class="section-lede">Runtime systems decide which messages and observations enter inference, which computations and checks to run, and when to release an action. These decisions have to account for the motion already in progress.</p>
+  <figure class="figure">
+    <button type="button" class="figure-zoom" aria-label="Enlarge the runtime assurance figure"><img src="assets/figures/survey-runtime-v1.png" width="2290" height="1540" loading="lazy" alt="Runtime orchestration, pipelined preparation across two successive action segments, and retry decisions under the remaining handoff budget."></button>
+    <figcaption>Figure 6. Runtime decisions and action handoff. The three panels connect orchestration, pipelined preparation during ongoing motion, and conditional retries within the handoff budget.</figcaption>
+  </figure>
+  <div class="layer-notes">
+    <div>
+      <h3>Use the right evidence at release</h3>
+      <p>Permissions govern which updates may be used. Observation timestamps and state checks help determine whether a proposal still fits the scene when it is handed off.</p>
+    </div>
+    <div>
+      <h3>Turn checks into an executable workload</h3>
+      <p>Changing precision, repeating computation, and verifying a proposal all affect the release time. The runtime passes those operations and their timing dependencies to the hardware.</p>
+    </div>
+  </div>
+  <a class="text-link" href="#literature?layer=2">Browse runtime systems literature →</a>
+</section>
+
+<section class="section wrap layer" id="hardware" aria-labelledby="hardware-title">
+  <p class="kicker">Integrity and resource coordination</p>
+  <h2 id="hardware-title">Computing Hardware</h2>
+  <p class="section-lede">Processors, memory, and interconnects carry out the inference, checking, and correction selected by runtime. The hardware layer determines whether the required computation completes reliably and in time to serve the action.</p>
+  <figure class="figure">
+    <button type="button" class="figure-zoom" aria-label="Enlarge the hardware assurance figure"><img src="assets/figures/survey-hardware-v1.png" width="2312" height="1046" loading="lazy" alt="A VLA attention operator, its integrity check and recovery path, and the GPU resources shared by inference, checking, and re-execution."></button>
+    <figcaption>Figure 7. From a VLA operator check to shared GPU resources. Inference, checking, and re-execution use common compute and memory resources.</figcaption>
+  </figure>
+  <div class="layer-notes">
+    <div>
+      <h3>Establish what computation can be trusted</h3>
+      <p>Code and model state require different protection from numerical operations. Integrity checks identify which part of execution has deviated and whether affected work needs to be repeated.</p>
+    </div>
+    <div>
+      <h3>Budget for inference and assurance together</h3>
+      <p>Device capabilities, data movement, and interference determine the cost of running both workloads. Their dependencies determine which operations can overlap and when a checked action can reach the robot.</p>
+    </div>
+  </div>
+  <a class="text-link" href="#literature?layer=3">Browse computing hardware literature →</a>
+</section>
+
+<section class="section wrap layer" id="physical" aria-labelledby="physical-title">
+  <p class="kicker">Monitoring, intervention, and recovery</p>
+  <h2 id="physical-title">Physical Execution and Feedback</h2>
+  <p class="section-lede">Physical execution reveals how a computed command changes robot motion, contact, and task progress. Feedback shows when the realized behavior deviates and which responses are still feasible.</p>
+  <figure class="figure">
+    <button type="button" class="figure-zoom" aria-label="Enlarge the physical execution figure"><img src="assets/figures/survey-physical-v1.png" width="2312" height="1203" loading="lazy" alt="Motion adjustment, task recovery, and protective stopping, with response timing aligned to ongoing robot motion."></button>
+    <figcaption>Figure 8. Physical execution, monitoring, and response windows. The timelines show when a command can still be adjusted, a subtask recovered, or motion stopped.</figcaption>
+  </figure>
+  <div class="layer-notes">
+    <div>
+      <h3>Match the response to the deviation</h3>
+      <p>A monitor can use changes in motion, contact, or task state to justify a command adjustment, a recovery attempt, or a protective stop. The time between detection and the last opportunity to act constrains that choice.</p>
+    </div>
+    <div>
+      <h3>Check what recovery restores</h3>
+      <p>Recovery is judged by the conditions it restores for subsequent actions and by its effect on the complete task. Fresh observations and execution records inform the next round of planning and checking.</p>
+    </div>
+  </div>
+  <a class="text-link" href="#literature?layer=4">Browse physical execution literature →</a>
+</section>
+
+<section class="section wrap layer" id="tradeoffs" aria-labelledby="tradeoffs-title">
+  <p class="kicker">Cross-layer analysis</p>
+  <h2 id="tradeoffs-title">Efficiency and Trustworthiness</h2>
+  <p class="section-lede">Inference and assurance share time, compute, and memory. An acceleration changes how a command is computed or when it arrives. An extra check can improve the basis for releasing a proposal while leaving less time to act on it.</p>
+  <figure class="figure">
+    <button type="button" class="figure-zoom" aria-label="Enlarge the efficiency and trustworthiness figure"><img src="assets/figures/survey-tradeoffs-v1.png" width="2064" height="1194" loading="lazy" alt="Acceleration and assurance interact through shared resources, action delivery, and the physical feedback that shapes subsequent decisions."></button>
+    <figcaption>Figure 4. Cross-layer coupling from local acceleration and assurance to complete-task cost. The schematic compares work, motion, and handoff under matched conditions.</figcaption>
+  </figure>
+  <div class="layer-notes">
+    <div>
+      <h3>Follow the effects through the loop</h3>
+      <p>Measure the change at the component where it occurs, then follow it through action handoff and physical execution. The same speedup can have different effects depending on observation age, contention, and the need for recovery.</p>
+    </div>
+    <div>
+      <h3>Compare under matched conditions</h3>
+      <p>Compare fixed and adaptive configurations under common task, risk, platform, and assurance conditions. Record resource use, check completion, action release, and task outcomes together, including safety and recovery.</p>
+    </div>
+  </div>
+  <a class="text-link" href="#literature?layer=5">Browse evaluation and benchmarks →</a>
+</section>
+
+
+    <section class="section-band" id="timeline" aria-labelledby="timeline-title">
+      <div class="section wrap">
+        <div class="split-heading">
+          <div><p class="kicker">Research timeline</p><h2 id="timeline-title">Four branches of trustworthy execution.</h2></div>
+          <p>Explore dated work across the execution stack. Focus on one layer, jump to a year, or switch to the selected milestones.</p>
+        </div>
+        <div id="timeline-app"></div>
+        <details class="fig-details timeline-detail"><summary>View the complete timeline figure</summary>
+        <figure class="figure timeline-figure"><button type="button" class="figure-zoom" aria-label="Enlarge the research timeline"><img src="assets/figures/survey-timeline-v1.png" width="2064" height="1184" loading="lazy" alt="Selected developments in trustworthy embodied execution between 2014 and 2026."></button><figcaption>Figure 1. Timeline of representative studies, benchmarks, and industry releases.</figcaption></figure>
+        </details>
+      </div>
+    </section>
+
+    <section class="section wrap" id="literature" aria-labelledby="literature-title">
+      <p class="kicker">Literature catalog</p>
+      <h2 id="literature-title">Find work by layer or topic.</h2>
+      <p class="section-lede">Explore <span data-library-total>138</span> resources organized by the survey’s classification. The catalog also covers background papers, evaluation studies, and benchmarks.</p>
+      <details class="fig-details taxonomy-detail">
+        <summary>View the taxonomy from the paper</summary>
+        <figure class="figure"><button type="button" class="figure-zoom" aria-label="Enlarge the survey taxonomy"><img src="assets/figures/survey-taxonomy-v1.png" width="2106" height="2040" loading="lazy" alt="Taxonomy of the survey across model software, runtime systems, computing hardware, and physical execution."></button><figcaption>Figure 3. Literature taxonomy across four system layers. Section numbers follow the IEEE manuscript. <a href="https://www.preprints.org/manuscript/202612.0221">Read the preprint ↗</a></figcaption></figure>
+      </details>
+      <div id="library-app"></div>
+      <noscript><p><a href="https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution">Browse the catalog on GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="section-band citation-band" id="cite" aria-labelledby="cite-title">
+      <div class="section wrap">
+        <p class="kicker">Citation</p>
+        <h2 id="cite-title">Cite this survey.</h2>
+        <p class="section-lede">Version 1 · Preprints.org · December 2, 2026 · <a href="https://doi.org/10.20944/preprints202612.0221.v1">10.20944/preprints202612.0221.v1</a></p>
+        <div class="citation-box">
+          <div class="citation-tools"><strong>BibTeX</strong><div><a class="button small" href="data/survey.bib" download>Download</a> <button class="button small" id="copy-bib" type="button" disabled>Copy BibTeX</button></div></div>
+          <pre><code id="bibtex"></code></pre>
+          <span class="sr-only" id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">↻</span> Embodied AI Execution</a><div><a href="https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution">GitHub</a><a href="https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/blob/master/CONTRIBUTING.md">Contribute a paper ↗</a></div></div></footer>
+  <dialog id="figure-dialog" aria-labelledby="figure-dialog-caption">
+    <div class="dialog-top"><p id="figure-dialog-caption"></p><button type="button" class="button small" id="close-figure">Close <span aria-hidden="true">×</span></button></div>
+    <div class="dialog-image-view"><img id="expanded-figure" alt=""></div>
+  </dialog>
+</body>
+</html>

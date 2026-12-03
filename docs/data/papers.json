@@ -1,0 +1,3106 @@
+{
+  "taxonomy": [
+    {
+      "id": "0",
+      "title": "Background and Related Work",
+      "groups": [
+        {
+          "id": "0.1",
+          "title": "Related Surveys",
+          "children": []
+        },
+        {
+          "id": "0.2",
+          "title": "Foundation Models",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Model Software",
+      "groups": [
+        {
+          "id": "1.1",
+          "title": "Model Risk Sources and Behavioral Effects",
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "Malicious manipulation of model inputs and resources"
+            },
+            {
+              "id": "1.1.2",
+              "title": "Environmental disturbances and observation changes"
+            },
+            {
+              "id": "1.1.3",
+              "title": "Computational errors and action deviations"
+            },
+            {
+              "id": "1.1.4",
+              "title": "Decision anomalies in task understanding and action generation"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Evidence for Model Risk Assessment",
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "Malicious input and model compromise detection"
+            },
+            {
+              "id": "1.2.2",
+              "title": "Observation shift and failure risk assessment"
+            },
+            {
+              "id": "1.2.3",
+              "title": "Computational error detection and behavioral sensitivity"
+            },
+            {
+              "id": "1.2.4",
+              "title": "Task grounding and candidate quality assessment"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Model Protection and Behavioral Evaluation",
+          "children": [
+            {
+              "id": "1.3.1",
+              "title": "Input repair and representation robustness"
+            },
+            {
+              "id": "1.3.2",
+              "title": "Robustness against computational perturbations"
+            },
+            {
+              "id": "1.3.3",
+              "title": "Decision constraints and candidate verification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Runtime Systems",
+      "groups": [
+        {
+          "id": "2.1",
+          "title": "Runtime Risk Sources and Execution Effects",
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "Malicious interference with communication"
+            },
+            {
+              "id": "2.1.2",
+              "title": "Environmental changes during inference and action handoff"
+            },
+            {
+              "id": "2.1.3",
+              "title": "Computational deviations from approximation and faults"
+            },
+            {
+              "id": "2.1.4",
+              "title": "Decision anomalies at candidate release"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Evidence for Runtime Risk Assessment",
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "Communication permission and behavior checks"
+            },
+            {
+              "id": "2.2.2",
+              "title": "Observation age and state consistency checks"
+            },
+            {
+              "id": "2.2.3",
+              "title": "Configuration deviation and computation integrity checks"
+            },
+            {
+              "id": "2.2.4",
+              "title": "Candidate quality and regeneration evidence"
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Runtime Protection and Execution Evaluation",
+          "children": [
+            {
+              "id": "2.3.1",
+              "title": "Communication protection and temporal coordination"
+            },
+            {
+              "id": "2.3.2",
+              "title": "Computation adaptation and fault recovery"
+            },
+            {
+              "id": "2.3.3",
+              "title": "Candidate verification and supervision scheduling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Computing Hardware",
+      "groups": [
+        {
+          "id": "3.1",
+          "title": "Platform Integrity and Fault Tolerance",
+          "children": [
+            {
+              "id": "3.1.1",
+              "title": "Integrity of executable code and model state"
+            },
+            {
+              "id": "3.1.2",
+              "title": "Detection and recovery of transient errors"
+            },
+            {
+              "id": "3.1.3",
+              "title": "Device diagnostics and hardware redundancy"
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Deployment Characteristics and Resource Constraints",
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "Workload characteristics and deployment costs"
+            },
+            {
+              "id": "3.2.2",
+              "title": "Hardware realization of approximations"
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "State Management and Coordinated Execution",
+          "children": [
+            {
+              "id": "3.3.1",
+              "title": "Computation state maintenance and verification support"
+            },
+            {
+              "id": "3.3.2",
+              "title": "Competition between inference and assurance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Physical Execution and Feedback",
+      "groups": [
+        {
+          "id": "4.1",
+          "title": "Physical Execution Deviations and Feedback Evidence",
+          "children": [
+            {
+              "id": "4.1.1",
+              "title": "Attacks realized through physical interaction"
+            },
+            {
+              "id": "4.1.2",
+              "title": "Changing environments and degrading bodies"
+            },
+            {
+              "id": "4.1.3",
+              "title": "Local action quality versus task progression"
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Physical Risk Monitoring and Prediction",
+          "children": [
+            {
+              "id": "4.2.1",
+              "title": "Cross-modal and attack-aware consistency"
+            },
+            {
+              "id": "4.2.2",
+              "title": "Physical constraints and imminent hazards"
+            },
+            {
+              "id": "4.2.3",
+              "title": "Sensor, actuator, and feedback integrity"
+            },
+            {
+              "id": "4.2.4",
+              "title": "Progress monitoring and failure localization"
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Execution Intervention and Safe Recovery",
+          "children": [
+            {
+              "id": "4.3.1",
+              "title": "From malicious evidence to bounded action protection"
+            },
+            {
+              "id": "4.3.2",
+              "title": "Safety constraints and context-dependent intervention"
+            },
+            {
+              "id": "4.3.3",
+              "title": "Compensation under altered physical capability"
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Recovery Outcomes and Feedback Limitations",
+          "children": [
+            {
+              "id": "4.4.1",
+              "title": "Recovering local execution and task state"
+            },
+            {
+              "id": "4.4.2",
+              "title": "Assessing recovery rather than just detection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Evaluation and Benchmarks",
+      "groups": [
+        {
+          "id": "5.1",
+          "title": "Benchmarks and Datasets",
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "Environmental and Perceptual Robustness"
+            },
+            {
+              "id": "5.1.2",
+              "title": "Instruction Grounding and Task Planning"
+            },
+            {
+              "id": "5.1.3",
+              "title": "Safety and Constraint Satisfaction"
+            },
+            {
+              "id": "5.1.4",
+              "title": "Numerical Fidelity and Efficiency"
+            },
+            {
+              "id": "5.1.5",
+              "title": "Physical Faults and Failure Severity"
+            },
+            {
+              "id": "5.1.6",
+              "title": "Failure Diagnosis and Recovery"
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Evaluation Studies",
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "Hardware and Deployment Performance"
+            },
+            {
+              "id": "5.2.2",
+              "title": "Runtime Timing and Resource Evaluation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "P001",
+      "title": "A Survey on Robotics with Foundation Models: toward Embodied AI",
+      "year": 2024,
+      "venue": "arXiv",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "Foundation Model",
+        "Robot Learning"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2402.02385",
+        "pdf": "https://arxiv.org/pdf/2402.02385"
+      }
+    },
+    {
+      "id": "P002",
+      "title": "Large-scale multimodal model based embodied intelligent robots: A survey",
+      "year": 2026,
+      "venue": "EAAI",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "Multimodal Model",
+        "Embodied Robot"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1016/j.engappai.2025.112991"
+      }
+    },
+    {
+      "id": "P003",
+      "title": "Towards Robust and Secure Embodied AI: A Survey on Vulnerabilities and Attacks",
+      "year": 2026,
+      "venue": "ACM CSUR",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "Vulnerability",
+        "Security"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1145/3806048"
+      }
+    },
+    {
+      "id": "P004",
+      "title": "Embodied Intelligence Security with Vision-language Models: A Survey",
+      "year": 2026,
+      "venue": "MIR",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "VLM",
+        "Embodied Security"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1007/s11633-025-1626-x"
+      }
+    },
+    {
+      "id": "P005",
+      "title": "Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "Taxonomy",
+        "Embodied AI"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.02900",
+        "pdf": "https://arxiv.org/pdf/2605.02900"
+      }
+    },
+    {
+      "id": "P006",
+      "title": "From Bits to Atoms: A survey of cross-layer safety in Embodied AI",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "Cross-layer",
+        "Physical Safety"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.14038",
+        "pdf": "https://arxiv.org/pdf/2610.14038"
+      }
+    },
+    {
+      "id": "P007",
+      "title": "A Survey on Efficient Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "IEEE TPAMI (accepted",
+      "stage": "Survey",
+      "tags": [
+        "Survey",
+        "VLA",
+        "Efficiency"
+      ],
+      "topics": [
+        "0.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.24795",
+        "pdf": "https://arxiv.org/pdf/2510.24795",
+        "project": "https://evla-survey.github.io/"
+      }
+    },
+    {
+      "id": "P008",
+      "title": "Octo: An Open-Source Generalist Robot Policy",
+      "year": 2024,
+      "venue": "RSS",
+      "stage": "Foundation model",
+      "tags": [
+        "Robot Policy",
+        "Generalist",
+        "Multi-task"
+      ],
+      "topics": [
+        "0.2"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.15607/RSS.2024.XX.090",
+        "code": "https://github.com/octo-models/octo",
+        "project": "https://octo-models.github.io/"
+      }
+    },
+    {
+      "id": "P009",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "year": 2025,
+      "venue": "CoRL",
+      "stage": "Foundation model",
+      "tags": [
+        "VLA",
+        "Foundation Model",
+        "Open Source"
+      ],
+      "topics": [
+        "0.2"
+      ],
+      "links": {
+        "paper": "https://proceedings.mlr.press/v270/kim25c.html",
+        "pdf": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf",
+        "code": "https://github.com/openvla/openvla",
+        "project": "https://openvla.github.io/"
+      }
+    },
+    {
+      "id": "P010",
+      "title": "GR-2: A Generative Video-Language-Action Model with Web-Scale Knowledge for Robot Manipulation",
+      "year": 2024,
+      "venue": "arXiv",
+      "stage": "Foundation model",
+      "tags": [
+        "VLA",
+        "Video Generation",
+        "Manipulation"
+      ],
+      "topics": [
+        "0.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.06158",
+        "pdf": "https://arxiv.org/pdf/2410.06158",
+        "project": "https://gr2-manipulation.github.io/"
+      }
+    },
+    {
+      "id": "P011",
+      "title": "World Action Models are Zero-shot Policies",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Foundation model",
+      "tags": [
+        "WAM",
+        "World Model",
+        "Zero-shot Policy"
+      ],
+      "topics": [
+        "0.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.15922",
+        "pdf": "https://arxiv.org/pdf/2602.15922",
+        "code": "https://github.com/dreamzero0/dreamzero",
+        "project": "https://dreamzero0.github.io/"
+      }
+    },
+    {
+      "id": "P012",
+      "title": "Phantom Menace: Exploring and Enhancing the Robustness of VLA Models Against Physical Sensor Attacks",
+      "year": 2026,
+      "venue": "AAAI",
+      "stage": "Attack and evaluation",
+      "tags": [
+        "VLA",
+        "Sensor Attack",
+        "Robustness"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2511.10008",
+        "pdf": "https://arxiv.org/pdf/2511.10008"
+      }
+    },
+    {
+      "id": "P013",
+      "title": "DRIFT: Derailing Denoising Trajectories of Flow-Matching VLAs with Adversarial Patch Attack",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Attack and evaluation",
+      "tags": [
+        "VLA",
+        "Flow Matching",
+        "Adversarial Patch"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.03207",
+        "pdf": "https://arxiv.org/pdf/2608.03207"
+      }
+    },
+    {
+      "id": "P014",
+      "title": "Jailbreaking LLM-Controlled Robots",
+      "year": 2025,
+      "venue": "ICRA",
+      "stage": "Attack and evaluation",
+      "tags": [
+        "LLM Robot",
+        "Jailbreak",
+        "Physical Risk"
+      ],
+      "topics": [
+        "1.1.1",
+        "4.1.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1109/ICRA55743.2025.11128119"
+      }
+    },
+    {
+      "id": "P015",
+      "title": "Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Attack and evaluation",
+      "tags": [
+        "VLM Robot",
+        "Prompt Injection",
+        "Real World"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.05715",
+        "pdf": "https://arxiv.org/pdf/2608.05715"
+      }
+    },
+    {
+      "id": "P016",
+      "title": "Goal-oriented backdoor attack against vision-language-action models via physical objects",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Training-time poisoning",
+      "tags": [
+        "VLA",
+        "Backdoor",
+        "Physical Trigger"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.09269",
+        "pdf": "https://arxiv.org/pdf/2510.09269"
+      }
+    },
+    {
+      "id": "P017",
+      "title": "TrojanWorld: Backdooring World-Model Agents via Imagination Steering",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Training-time poisoning",
+      "tags": [
+        "World Model",
+        "Backdoor",
+        "Imagination"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.07051",
+        "pdf": "https://arxiv.org/pdf/2609.07051"
+      }
+    },
+    {
+      "id": "P018",
+      "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+      "year": 2024,
+      "venue": "NeurIPS",
+      "stage": "Memory poisoning",
+      "tags": [
+        "LLM Agent",
+        "Memory Poisoning",
+        "Retrieval"
+      ],
+      "topics": [
+        "1.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2407.12784",
+        "pdf": "https://arxiv.org/pdf/2407.12784"
+      }
+    },
+    {
+      "id": "P019",
+      "title": "LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Benchmark",
+      "tags": [
+        "VLA",
+        "Robustness",
+        "LIBERO"
+      ],
+      "topics": [
+        "1.1.2",
+        "5.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.13626",
+        "pdf": "https://arxiv.org/pdf/2510.13626",
+        "code": "https://github.com/sylvestf/LIBERO-plus",
+        "project": "https://sylvestf.github.io/LIBERO-plus/"
+      }
+    },
+    {
+      "id": "P020",
+      "title": "LIBERO-Occ: Evaluating and Improving Vision-Language-Action Models under Scene-Induced Occlusion via Viewpoint Imagination",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Benchmark and protection",
+      "tags": [
+        "VLA",
+        "Occlusion",
+        "Viewpoint Imagination"
+      ],
+      "topics": [
+        "1.1.2",
+        "1.3.1",
+        "5.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.10862",
+        "pdf": "https://arxiv.org/pdf/2606.10862",
+        "code": "https://github.com/litsh/Libero-Occ"
+      }
+    },
+    {
+      "id": "P021",
+      "title": "Are Vision-Language-Action Models Robust to One-Step Observation Perturbations?",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Robustness evaluation",
+      "tags": [
+        "VLA",
+        "Observation Perturbation",
+        "Action Chunking"
+      ],
+      "topics": [
+        "1.1.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.32550",
+        "pdf": "https://arxiv.org/pdf/2609.32550"
+      }
+    },
+    {
+      "id": "P022",
+      "title": "Dependability analysis and hardening of vision transformers against soft errors",
+      "year": 2026,
+      "venue": "J. Supercomputing",
+      "stage": "Fault injection and hardening",
+      "tags": [
+        "ViT",
+        "Soft Error",
+        "Fault Hardening"
+      ],
+      "topics": [
+        "1.1.3",
+        "1.2.3"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1007/s11227-026-08373-0"
+      }
+    },
+    {
+      "id": "P023",
+      "title": "QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Quantization and evaluation",
+      "tags": [
+        "VLA",
+        "Quantization",
+        "Channel Sensitivity"
+      ],
+      "topics": [
+        "1.1.3",
+        "1.2.3",
+        "2.1.3",
+        "2.2.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.03782",
+        "pdf": "https://arxiv.org/pdf/2602.03782",
+        "code": "https://github.com/AutoLab-SAI-SJTU/QVLA"
+      }
+    },
+    {
+      "id": "P024",
+      "title": "SQAP-VLA: A Synergistic Quantization-Aware Pruning Framework for High-Performance Vision-Language-Action Models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Calibration and pruning",
+      "tags": [
+        "VLA",
+        "Quantization",
+        "Pruning"
+      ],
+      "topics": [
+        "1.1.3",
+        "2.1.3",
+        "2.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.09090",
+        "pdf": "https://arxiv.org/pdf/2509.09090",
+        "project": "https://github.com/ecdine/SQAP-VLA"
+      }
+    },
+    {
+      "id": "P025",
+      "title": "When Vision Overrides Language: Evaluating and Mitigating Counterfactual Failures in VLAs",
+      "year": 2026,
+      "venue": "CoRL",
+      "stage": "Benchmark and mitigation",
+      "tags": [
+        "VLA",
+        "Counterfactual",
+        "Language Grounding"
+      ],
+      "topics": [
+        "1.1.4",
+        "5.1.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.17659",
+        "pdf": "https://arxiv.org/pdf/2602.17659",
+        "code": "https://github.com/yuffish/VLA-CF",
+        "project": "https://vla-cf.github.io/"
+      }
+    },
+    {
+      "id": "P026",
+      "title": "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents",
+      "year": 2025,
+      "venue": "ICML",
+      "stage": "Benchmark",
+      "tags": [
+        "Benchmark",
+        "Multimodal Agent",
+        "Task Planning"
+      ],
+      "topics": [
+        "1.1.4",
+        "5.1.2"
+      ],
+      "links": {
+        "paper": "https://proceedings.mlr.press/v267/yang25f.html",
+        "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/yang25f/yang25f.pdf",
+        "code": "https://github.com/EmbodiedBench/EmbodiedBench",
+        "project": "https://embodiedbench.github.io/"
+      }
+    },
+    {
+      "id": "P027",
+      "title": "A Framework for Benchmarking and Aligning Task-Planning Safety in LLM-Based Embodied Agents",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Benchmark and alignment",
+      "tags": [
+        "Benchmark",
+        "Task Planning",
+        "Safety Alignment"
+      ],
+      "topics": [
+        "1.1.4",
+        "5.1.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2504.14650",
+        "pdf": "https://arxiv.org/pdf/2504.14650"
+      }
+    },
+    {
+      "id": "P028",
+      "title": "Sentinel: Sota model to protect against prompt injections",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Input screening",
+      "tags": [
+        "LLM",
+        "Prompt Injection",
+        "Input Screening"
+      ],
+      "topics": [
+        "1.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.05446",
+        "pdf": "https://arxiv.org/pdf/2506.05446"
+      }
+    },
+    {
+      "id": "P029",
+      "title": "PEFTGuard: Detecting Backdoor Attacks Against Parameter-Efficient Fine-Tuning",
+      "year": 2025,
+      "venue": "IEEE S&P",
+      "stage": "Pre-deployment detection",
+      "tags": [
+        "PEFT",
+        "Backdoor Detection",
+        "Weight Feature"
+      ],
+      "topics": [
+        "1.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2411.17453",
+        "pdf": "https://arxiv.org/pdf/2411.17453"
+      }
+    },
+    {
+      "id": "P030",
+      "title": "TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Runtime detection",
+      "tags": [
+        "VLA",
+        "Backdoor Detection",
+        "Runtime"
+      ],
+      "topics": [
+        "1.2.1",
+        "4.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.09462",
+        "pdf": "https://arxiv.org/pdf/2610.09462"
+      }
+    },
+    {
+      "id": "P031",
+      "title": "Are vision language models robust to uncertain inputs?",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Uncertainty evaluation",
+      "tags": [
+        "VLM",
+        "Uncertainty",
+        "Robustness"
+      ],
+      "topics": [
+        "1.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.11804",
+        "pdf": "https://arxiv.org/pdf/2505.11804"
+      }
+    },
+    {
+      "id": "P032",
+      "title": "Failure Prediction at Runtime for Generative Robot Policies",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "stage": "Runtime failure prediction",
+      "tags": [
+        "Generative Policy",
+        "Failure Prediction",
+        "Runtime"
+      ],
+      "topics": [
+        "1.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.09459",
+        "pdf": "https://arxiv.org/pdf/2510.09459",
+        "code": "https://github.com/learnsyslab/fiper",
+        "project": "https://tum-lsy.github.io/fiper_website/"
+      }
+    },
+    {
+      "id": "P033",
+      "title": "Perturbation-Based Epistemic Uncertainty for Failure Detection in Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Failure detection",
+      "tags": [
+        "VLA",
+        "Epistemic Uncertainty",
+        "Failure Detection"
+      ],
+      "topics": [
+        "1.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.20754",
+        "pdf": "https://arxiv.org/pdf/2606.20754"
+      }
+    },
+    {
+      "id": "P034",
+      "title": "VLA-Scope: Shift-Aware Failure Prediction for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Failure prediction",
+      "tags": [
+        "VLA",
+        "Distribution Shift",
+        "Failure Prediction"
+      ],
+      "topics": [
+        "1.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.21246",
+        "pdf": "https://arxiv.org/pdf/2609.21246"
+      }
+    },
+    {
+      "id": "P035",
+      "title": "Error-Resilient Transformers: A Novel Soft Error Vulnerability Guided Approach to Error Checking and Suppression",
+      "year": 2026,
+      "venue": "JETTA",
+      "stage": "Computation checking",
+      "tags": [
+        "Transformer",
+        "Soft Error",
+        "Checksum"
+      ],
+      "topics": [
+        "1.2.3"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1007/s10836-026-06227-4"
+      }
+    },
+    {
+      "id": "P036",
+      "title": "Certifiably Quantisation-Robust training and inference of Neural Networks",
+      "year": 2025,
+      "venue": "AISTATS",
+      "stage": "Certified numerical bounds",
+      "tags": [
+        "Neural Network",
+        "Quantization",
+        "Certified Bound"
+      ],
+      "topics": [
+        "1.2.3"
+      ],
+      "links": {
+        "paper": "https://proceedings.mlr.press/v258/dang25a.html",
+        "pdf": "https://raw.githubusercontent.com/mlresearch/v258/main/assets/dang25a/dang25a.pdf",
+        "code": "https://github.com/danghue18/Certifiably-Quantisation-Robust-training-and-inference"
+      }
+    },
+    {
+      "id": "P037",
+      "title": "Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Mechanistic assessment",
+      "tags": [
+        "VLA",
+        "Language Grounding",
+        "Interpretability"
+      ],
+      "topics": [
+        "1.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.10178",
+        "pdf": "https://arxiv.org/pdf/2610.10178"
+      }
+    },
+    {
+      "id": "P038",
+      "title": "Confidence Calibration in Vision-Language-Action Models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Confidence calibration",
+      "tags": [
+        "VLA",
+        "Confidence",
+        "Calibration"
+      ],
+      "topics": [
+        "1.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2507.17383",
+        "pdf": "https://arxiv.org/pdf/2507.17383",
+        "code": "https://github.com/thomaspzollo/vla_calibration"
+      }
+    },
+    {
+      "id": "P039",
+      "title": "From foresight to forethought: VLM-in-the-loop policy steering via latent alignment",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Pre-action candidate assessment",
+      "tags": [
+        "World Model",
+        "VLM",
+        "Candidate Verification"
+      ],
+      "topics": [
+        "1.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2502.01828",
+        "pdf": "https://arxiv.org/pdf/2502.01828",
+        "code": "https://github.com/CMU-IntentLab/Forewarn",
+        "project": "https://yilin-wu98.github.io/forewarn/"
+      }
+    },
+    {
+      "id": "P040",
+      "title": "When attention betrays: Erasing backdoor attacks in robotic policies by reconstructing visual tokens",
+      "year": 2026,
+      "venue": "ICRA",
+      "stage": "Inference-time input repair",
+      "tags": [
+        "Robot Policy",
+        "Backdoor Defense",
+        "Token Reconstruction"
+      ],
+      "topics": [
+        "1.3.1",
+        "4.2.1",
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.03153",
+        "pdf": "https://arxiv.org/pdf/2602.03153"
+      }
+    },
+    {
+      "id": "P041",
+      "title": "Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking",
+      "year": 2026,
+      "venue": "IROS",
+      "stage": "Robust fine-tuning",
+      "tags": [
+        "VLA",
+        "Physical Patch",
+        "Robust Fine-tuning"
+      ],
+      "topics": [
+        "1.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.03231",
+        "pdf": "https://arxiv.org/pdf/2608.03231"
+      }
+    },
+    {
+      "id": "P042",
+      "title": "StableVLA: Towards Robust Vision-Language-Action Models without Extra Data",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Representation protection",
+      "tags": [
+        "VLA",
+        "Information Bottleneck",
+        "Robustness"
+      ],
+      "topics": [
+        "1.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.18287",
+        "pdf": "https://arxiv.org/pdf/2605.18287",
+        "code": "https://github.com/DAGroup-PKU/HumanNet",
+        "project": "https://dagroup-pku.github.io/StableVLA/"
+      }
+    },
+    {
+      "id": "P043",
+      "title": "Improving Deep Neural Network Reliability via Transient-Fault-Aware Design and Training",
+      "year": 2025,
+      "venue": "IEEE TETC",
+      "stage": "Fault-aware design and training",
+      "tags": [
+        "DNN",
+        "Fault-aware Training",
+        "Reliability"
+      ],
+      "topics": [
+        "1.3.2"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1109/TETC.2024.3520672",
+        "pdf": "https://iris.unitn.it/retrieve/handle/11572/458770/1099554/Improving_Deep_Neural_Network_Reliability_via_Transient-Fault-Aware_Design_and_Training.pdf",
+        "code": "https://github.com/diehardnet/diehardnet"
+      }
+    },
+    {
+      "id": "P044",
+      "title": "HoloQ-VLA: Uniform W4A4 quantization of vision-language-action models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Quantization calibration",
+      "tags": [
+        "VLA",
+        "W4A4",
+        "Quantization"
+      ],
+      "topics": [
+        "1.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.28803",
+        "pdf": "https://arxiv.org/pdf/2605.28803"
+      }
+    },
+    {
+      "id": "P045",
+      "title": "VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Benchmark",
+      "tags": [
+        "Benchmark",
+        "VLA",
+        "Quantization"
+      ],
+      "topics": [
+        "1.3.2",
+        "2.2.3",
+        "5.1.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.25376",
+        "pdf": "https://arxiv.org/pdf/2609.25376",
+        "code": "https://github.com/jiuyixu25/VLAQuantBench"
+      }
+    },
+    {
+      "id": "P046",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "stage": "Training-time alignment",
+      "tags": [
+        "VLA",
+        "Safe RL",
+        "CMDP"
+      ],
+      "topics": [
+        "1.3.3"
+      ],
+      "links": {
+        "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e185c7be603426028c32ae1003a59d78-Paper-Conference.pdf",
+        "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e185c7be603426028c32ae1003a59d78-Paper-Conference.pdf",
+        "code": "https://github.com/PKU-Alignment/SafeVLA",
+        "project": "https://safevla.github.io/"
+      }
+    },
+    {
+      "id": "P047",
+      "title": "Safety Guardrails for LLM-Enabled Robots",
+      "year": 2026,
+      "venue": "IEEE RA-L",
+      "stage": "Plan verification and correction",
+      "tags": [
+        "LLM Robot",
+        "Guardrail",
+        "Temporal Logic"
+      ],
+      "topics": [
+        "1.3.3",
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2503.07885",
+        "pdf": "https://arxiv.org/pdf/2503.07885",
+        "code": "https://github.com/KumarRobotics/RoboGuard",
+        "project": "https://robo-guard.github.io/"
+      }
+    },
+    {
+      "id": "P048",
+      "title": "SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Task Planning",
+      "year": 2023,
+      "venue": "CoRL",
+      "stage": "Planning and verification",
+      "tags": [
+        "LLM",
+        "3D Scene Graph",
+        "Task Planning"
+      ],
+      "topics": [
+        "1.3.3"
+      ],
+      "links": {
+        "paper": "https://openreview.net/forum?id=wMpOMO0Ss7a",
+        "project": "https://sayplan.github.io/"
+      }
+    },
+    {
+      "id": "P049",
+      "title": "Robots that ask for help: Uncertainty alignment for large language model planners",
+      "year": 2023,
+      "venue": "arXiv",
+      "stage": "Uncertainty-aware planning",
+      "tags": [
+        "LLM Planner",
+        "Uncertainty",
+        "Human Assistance"
+      ],
+      "topics": [
+        "1.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2307.01928",
+        "pdf": "https://arxiv.org/pdf/2307.01928",
+        "code": "https://github.com/google-research/google-research/tree/master/language_model_uncertainty",
+        "project": "https://robot-help.github.io/"
+      }
+    },
+    {
+      "id": "P050",
+      "title": "RoboMonkey: Scaling test-time sampling and verification for vision-language-action models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Test-time sampling and verification",
+      "tags": [
+        "VLA",
+        "Test-time Sampling",
+        "Action Verification"
+      ],
+      "topics": [
+        "1.3.3",
+        "2.1.4",
+        "2.2.4",
+        "2.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.17811",
+        "pdf": "https://arxiv.org/pdf/2506.17811",
+        "code": "https://github.com/robomonkey-vla/RoboMonkey",
+        "project": "https://robomonkey-vla.github.io/"
+      }
+    },
+    {
+      "id": "P051",
+      "title": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Embodied reasoning and evaluation",
+      "tags": [
+        "VLA",
+        "Embodied Reasoning",
+        "Safety Evaluation"
+      ],
+      "topics": [
+        "1.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.03342",
+        "pdf": "https://arxiv.org/pdf/2510.03342",
+        "project": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/"
+      }
+    },
+    {
+      "id": "P052",
+      "title": "On the (In)Security of Secure ROS2",
+      "year": 2022,
+      "venue": "ACM CCS",
+      "stage": "Middleware security evaluation",
+      "tags": [
+        "ROS2",
+        "Access Control",
+        "Middleware Security"
+      ],
+      "topics": [
+        "2.1.1"
+      ],
+      "links": {
+        "paper": "https://sites.google.com/view/secure-sros2/home",
+        "pdf": "https://tianweiz07.github.io/Papers/22-ccs-2.pdf",
+        "code": "https://github.com/victomteng1997/SROS2_Broadcast_Encryption"
+      }
+    },
+    {
+      "id": "P053",
+      "title": "Cybersecurity Simulation Environment for Drones in Naval Applications",
+      "year": 2026,
+      "venue": "Autonomous Sea Navigation",
+      "stage": "Cyber-physical simulation",
+      "tags": [
+        "Drone Swarm",
+        "Communication Attack",
+        "Simulation"
+      ],
+      "topics": [
+        "2.1.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.3233/NICSP260010",
+        "pdf": "https://www.di.fc.ul.pt/~pferreira/papers/Catarino2026Cyber.pdf"
+      }
+    },
+    {
+      "id": "P054",
+      "title": "VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Asynchronous execution",
+      "tags": [
+        "VLA",
+        "Asynchronous Inference",
+        "State Prediction"
+      ],
+      "topics": [
+        "2.1.2",
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.01031",
+        "pdf": "https://arxiv.org/pdf/2512.01031",
+        "code": "https://github.com/mit-han-lab/vlash"
+      }
+    },
+    {
+      "id": "P055",
+      "title": "FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Asynchronous execution",
+      "tags": [
+        "VLA",
+        "Action Chunking",
+        "Delay Compensation"
+      ],
+      "topics": [
+        "2.1.2",
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.24008",
+        "pdf": "https://arxiv.org/pdf/2607.24008",
+        "project": "https://jianghaiscu.github.io/FutureRTC_proj/"
+      }
+    },
+    {
+      "id": "P056",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "stage": "Action-chunk coordination",
+      "tags": [
+        "Flow Policy",
+        "Action Chunking",
+        "Real-time Execution"
+      ],
+      "topics": [
+        "2.1.2",
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf",
+        "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf",
+        "code": "https://github.com/Physical-Intelligence/real-time-chunking-kinetix",
+        "project": "https://pi.website/research/real_time_chunking"
+      }
+    },
+    {
+      "id": "P057",
+      "title": "Don't Run with Scissors: Pruning Breaks VLA Models but They Can Be Recovered",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Pruning and recovery",
+      "tags": [
+        "VLA",
+        "Pruning",
+        "Recovery"
+      ],
+      "topics": [
+        "2.1.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.08464",
+        "pdf": "https://arxiv.org/pdf/2510.08464",
+        "project": "https://gluestick-vla.github.io/"
+      }
+    },
+    {
+      "id": "P058",
+      "title": "Spec-VLA: Speculative Decoding for Vision-Language-Action Models with Relaxed Acceptance",
+      "year": 2025,
+      "venue": "EMNLP",
+      "stage": "Speculative decoding",
+      "tags": [
+        "VLA",
+        "Speculative Decoding",
+        "Relaxed Acceptance"
+      ],
+      "topics": [
+        "2.1.3",
+        "2.3.3"
+      ],
+      "links": {
+        "paper": "https://aclanthology.org/2025.emnlp-main.1367/",
+        "code": "https://github.com/PineTreeWss/SpecVLA"
+      }
+    },
+    {
+      "id": "P059",
+      "title": "ROSRV: Runtime Verification for Robots",
+      "year": 2014,
+      "venue": "RV",
+      "stage": "Runtime verification",
+      "tags": [
+        "ROS",
+        "Runtime Verification",
+        "Access Control"
+      ],
+      "topics": [
+        "2.2.1",
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1007/978-3-319-11164-3_20",
+        "code": "https://github.com/cansuerdogan/ROSRV"
+      }
+    },
+    {
+      "id": "P060",
+      "title": "ROS-Defender: SDN-Based Security Policy Enforcement for Robotic Applications",
+      "year": 2019,
+      "venue": "IEEE SPW",
+      "stage": "Communication monitoring and protection",
+      "tags": [
+        "ROS",
+        "SDN",
+        "Security Policy"
+      ],
+      "topics": [
+        "2.2.1",
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://orbilu.uni.lu/handle/10993/39887",
+        "pdf": "https://orbilu.uni.lu/bitstream/10993/39887/1/ROS_Defender__An_Intrusion_Prevention_Approach_to_Secure_Robots.pdf"
+      }
+    },
+    {
+      "id": "P061",
+      "title": "End-to-end timing analysis in ROS2",
+      "year": 2022,
+      "venue": "RTSS",
+      "stage": "Timing analysis",
+      "tags": [
+        "ROS2",
+        "Timing Analysis",
+        "Data Age"
+      ],
+      "topics": [
+        "2.2.2",
+        "5.2.2"
+      ],
+      "links": {
+        "paper": "https://daes.cs.tu-dortmund.de/storages/daes-cs/r/publications/teper_rtss_2022.pdf",
+        "pdf": "https://daes.cs.tu-dortmund.de/storages/daes-cs/r/publications/teper_rtss_2022.pdf",
+        "code": "https://github.com/HarunTeper/ros2-end-to-end"
+      }
+    },
+    {
+      "id": "P062",
+      "title": "RTI Connext QoS Reference Guide",
+      "year": 2026,
+      "venue": "RTI documentation",
+      "stage": "Middleware documentation",
+      "tags": [
+        "DDS",
+        "QoS",
+        "Liveliness"
+      ],
+      "topics": [
+        "2.2.2"
+      ],
+      "links": {
+        "paper": "https://community.rti.com/static/documentation/connext-dds/7.7.0/doc/manuals/connext_dds_professional/qos_reference/qos_reference/BasicQoS.htm"
+      }
+    },
+    {
+      "id": "P063",
+      "title": "ActFovea: Runtime safeguarding for VLA policies via spatiotemporal visual-action consistency",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Runtime safeguarding",
+      "tags": [
+        "VLA",
+        "Visual-action Consistency",
+        "Runtime Guard"
+      ],
+      "topics": [
+        "2.2.2",
+        "4.2.3",
+        "4.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.29169",
+        "pdf": "https://arxiv.org/pdf/2607.29169",
+        "code": "https://github.com/SunnyYWD/ActFovea"
+      }
+    },
+    {
+      "id": "P064",
+      "title": "SAVE: Software-Implemented Fault Tolerance for Model Inference against GPU Memory Bit Flips",
+      "year": 2025,
+      "venue": "USENIX ATC",
+      "stage": "Fault detection and selective recovery",
+      "tags": [
+        "GPU",
+        "Bit Flip",
+        "Selective Recovery"
+      ],
+      "topics": [
+        "2.2.3",
+        "2.3.2",
+        "3.1.2"
+      ],
+      "links": {
+        "paper": "https://www.usenix.org/conference/atc25/presentation/zheng",
+        "pdf": "https://www.usenix.org/system/files/atc25-zheng.pdf",
+        "code": "https://github.com/peterzheng98/gpu-memory"
+      }
+    },
+    {
+      "id": "P065",
+      "title": "Pre-VLA: Preemptive Runtime Verification for Reliable Vision-Language-Action and World-Model Rollouts",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Pre-execution verification",
+      "tags": [
+        "VLA",
+        "Runtime",
+        "Resampling"
+      ],
+      "topics": [
+        "2.2.4",
+        "2.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.22446",
+        "pdf": "https://arxiv.org/pdf/2605.22446"
+      }
+    },
+    {
+      "id": "P066",
+      "title": "Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Delay-aware action adaptation",
+      "tags": [
+        "VLA",
+        "Asynchronous Control",
+        "Delay-aware Adapter"
+      ],
+      "topics": [
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.25985",
+        "pdf": "https://arxiv.org/pdf/2606.25985"
+      }
+    },
+    {
+      "id": "P067",
+      "title": "DAM-VLA: Decoupled Asynchronous Multimodal Vision Language Action model",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Asynchronous multimodal execution",
+      "tags": [
+        "VLA",
+        "Multimodal",
+        "Asynchronous Execution"
+      ],
+      "topics": [
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.12105",
+        "pdf": "https://arxiv.org/pdf/2606.12105",
+        "project": "https://intuitive-robots.github.io/DAM-VLA/"
+      }
+    },
+    {
+      "id": "P068",
+      "title": "Inside NVIDIA Halos for Robotics: A Full-Stack Functional Safety System for Physical AI",
+      "year": 2026,
+      "venue": "NVIDIA Technical Blog",
+      "stage": "Industrial safety documentation",
+      "tags": [
+        "Physical AI",
+        "Functional Safety",
+        "Cross-layer"
+      ],
+      "topics": [
+        "2.3.1",
+        "3.1.3"
+      ],
+      "links": {
+        "paper": "https://developer.nvidia.com/blog/inside-nvidia-halos-for-robotics-a-full-stack-functional-safety-system-for-physical-ai/",
+        "code": "https://github.com/NVIDIA/halos-outside-in-safety"
+      }
+    },
+    {
+      "id": "P069",
+      "title": "QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Post-training quantization",
+      "tags": [
+        "VLA",
+        "Post-training Quantization",
+        "Scale Calibration"
+      ],
+      "topics": [
+        "2.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.20309",
+        "pdf": "https://arxiv.org/pdf/2602.20309",
+        "code": "https://github.com/AIoT-MLSys-Lab/QuantVLA",
+        "project": "https://quantvla.github.io/"
+      }
+    },
+    {
+      "id": "P070",
+      "title": "DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Dynamic precision adaptation",
+      "tags": [
+        "VLA",
+        "Dynamic Quantization",
+        "Temporal Adaptation"
+      ],
+      "topics": [
+        "2.3.2",
+        "3.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.07904",
+        "pdf": "https://arxiv.org/pdf/2603.07904",
+        "code": "https://anonymous.4open.science/r/DyQ-VLA-7F51/"
+      }
+    },
+    {
+      "id": "P071",
+      "title": "FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Review scheduling",
+      "tags": [
+        "VLA",
+        "Review Scheduling",
+        "Runtime"
+      ],
+      "topics": [
+        "2.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.31427",
+        "pdf": "https://arxiv.org/pdf/2610.31427",
+        "code": "https://github.com/FastHarness/fast-harness"
+      }
+    },
+    {
+      "id": "P072",
+      "title": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Cloud-edge deployment",
+      "tags": [
+        "VLA",
+        "Cloud-edge",
+        "Latency Tolerance"
+      ],
+      "topics": [
+        "2.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.00569",
+        "pdf": "https://arxiv.org/pdf/2608.00569",
+        "project": "https://daojiepeng.github.io/CloudEdgeVLA/"
+      }
+    },
+    {
+      "id": "P073",
+      "title": "GPUHammer: Rowhammer Attacks on GPU Memories are Practical",
+      "year": 2025,
+      "venue": "USENIX Security",
+      "stage": "Hardware attack evaluation",
+      "tags": [
+        "GPU",
+        "Rowhammer",
+        "Memory Integrity"
+      ],
+      "topics": [
+        "3.1.1"
+      ],
+      "links": {
+        "paper": "https://www.usenix.org/conference/usenixsecurity25/presentation/lin-shaopeng"
+      }
+    },
+    {
+      "id": "P074",
+      "title": "Bit-Flip Attacks on Vision-Language-Action Models: Action-Decoding Architecture Shapes the Vulnerability",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Weight-integrity attack",
+      "tags": [
+        "VLA",
+        "Bit Flip",
+        "Weight Integrity"
+      ],
+      "topics": [
+        "3.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.15475",
+        "pdf": "https://arxiv.org/pdf/2608.15475"
+      }
+    },
+    {
+      "id": "P075",
+      "title": "SAGE: Software-based Attestation for GPU Execution",
+      "year": 2023,
+      "venue": "USENIX ATC",
+      "stage": "Software attestation",
+      "tags": [
+        "GPU",
+        "Software Attestation",
+        "Execution Integrity"
+      ],
+      "topics": [
+        "3.1.1"
+      ],
+      "links": {
+        "paper": "https://www.usenix.org/conference/atc23/presentation/ivanov",
+        "code": "https://github.com/spcl/sage"
+      }
+    },
+    {
+      "id": "P076",
+      "title": "Graviton: Trusted Execution Environments on GPUs",
+      "year": 2018,
+      "venue": "OSDI",
+      "stage": "Trusted execution",
+      "tags": [
+        "GPU",
+        "TEE",
+        "Isolation"
+      ],
+      "topics": [
+        "3.1.1"
+      ],
+      "links": {
+        "paper": "https://www.usenix.org/conference/osdi18/presentation/volos"
+      }
+    },
+    {
+      "id": "P077",
+      "title": "ALBERTA: ALgorithm-Based Error Resilience in Transformer Architectures",
+      "year": 2024,
+      "venue": "arXiv",
+      "stage": "Algorithm-based fault tolerance",
+      "tags": [
+        "Transformer",
+        "ABFT",
+        "Error Resilience"
+      ],
+      "topics": [
+        "3.1.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2310.03841",
+        "pdf": "https://arxiv.org/pdf/2310.03841"
+      }
+    },
+    {
+      "id": "P078",
+      "title": "Custom Algorithm-based Fault Tolerance for Attention Layers in Transformers",
+      "year": 2025,
+      "venue": "IEEE SOCC",
+      "stage": "Algorithm-based fault tolerance",
+      "tags": [
+        "Attention",
+        "ABFT",
+        "Checksum"
+      ],
+      "topics": [
+        "3.1.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2507.16676",
+        "pdf": "https://arxiv.org/pdf/2507.16676"
+      }
+    },
+    {
+      "id": "P079",
+      "title": "AI-Driven Industrial Automation with AMD Versal AI Edge Series Gen 2",
+      "year": 2024,
+      "venue": "AMD technical brief",
+      "stage": "Industrial hardware documentation",
+      "tags": [
+        "FPGA SoC",
+        "ECC",
+        "Lockstep"
+      ],
+      "topics": [
+        "3.1.3"
+      ],
+      "links": {
+        "paper": "https://www.amd.com/content/dam/amd/en/documents/products/adaptive-socs-and-fpgas/versal/versal-ai-edge-gen2-industrial-solution-brief.pdf",
+        "pdf": "https://www.amd.com/content/dam/amd/en/documents/products/adaptive-socs-and-fpgas/versal/versal-ai-edge-gen2-industrial-solution-brief.pdf"
+      }
+    },
+    {
+      "id": "P080",
+      "title": "Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Workload characterization",
+      "tags": [
+        "VLA",
+        "Heterogeneous Computing",
+        "Profiling"
+      ],
+      "topics": [
+        "3.2.1",
+        "5.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.24447",
+        "pdf": "https://arxiv.org/pdf/2604.24447",
+        "project": "https://vla-leaderboard-01.vercel.app/"
+      }
+    },
+    {
+      "id": "P081",
+      "title": "Optimizing π0.5 Vision-Language-Action Robotic Model on Intel Core Ultra Series 3 Processor",
+      "year": 2026,
+      "venue": "Intel technical article",
+      "stage": "Technical deployment documentation",
+      "tags": [
+        "VLA",
+        "GPU-NPU",
+        "Edge Deployment"
+      ],
+      "topics": [
+        "3.2.1"
+      ],
+      "links": {
+        "paper": "https://docs.openedgeplatform.intel.com/2026.2/OEP-articles/publications/optimizing-pi0.5-lva-model.html"
+      }
+    },
+    {
+      "id": "P082",
+      "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Workload characterization",
+      "tags": [
+        "VLA",
+        "Workload Characterization",
+        "Data Movement"
+      ],
+      "topics": [
+        "3.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.05062",
+        "pdf": "https://arxiv.org/pdf/2610.05062"
+      }
+    },
+    {
+      "id": "P083",
+      "title": "How Fast Can I Run My VLA? Demystifying VLA Inference Performance with VLA-Perf",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Performance evaluation",
+      "tags": [
+        "VLA",
+        "Performance Modeling",
+        "Deployment"
+      ],
+      "topics": [
+        "3.2.1",
+        "5.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2602.18397",
+        "pdf": "https://arxiv.org/pdf/2602.18397",
+        "code": "https://github.com/NVlabs/vla-perf"
+      }
+    },
+    {
+      "id": "P084",
+      "title": "EdgeDAE: Acceleration of Diffusion Action Experts for Real-Time Physical AI with Tiny VLAs on Edge FPGA-GPU Systems",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "FPGA-GPU acceleration",
+      "tags": [
+        "VLA",
+        "Diffusion",
+        "FPGA-GPU"
+      ],
+      "topics": [
+        "3.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.00311",
+        "pdf": "https://arxiv.org/pdf/2610.00311"
+      }
+    },
+    {
+      "id": "P085",
+      "title": "A Motion-Aware Vector Quantization Framework with Centroid Reuse for Efficient VLA Inference",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Algorithm-hardware co-design",
+      "tags": [
+        "VLA",
+        "Vector Quantization",
+        "Accelerator"
+      ],
+      "topics": [
+        "3.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.24148",
+        "pdf": "https://arxiv.org/pdf/2607.24148"
+      }
+    },
+    {
+      "id": "P086",
+      "title": "SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Quantization and GPU kernels",
+      "tags": [
+        "WAM",
+        "Quantization",
+        "Action-guided Scaling"
+      ],
+      "topics": [
+        "3.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.39056",
+        "pdf": "https://arxiv.org/pdf/2609.39056"
+      }
+    },
+    {
+      "id": "P087",
+      "title": "FlashRT-PAI: Fast Kernels Are Not Fast Pipelines for Physical AI Inference",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "State and buffer management",
+      "tags": [
+        "Physical AI",
+        "CUDA Graph",
+        "State Consistency"
+      ],
+      "topics": [
+        "3.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.24349",
+        "pdf": "https://arxiv.org/pdf/2610.24349",
+        "code": "https://github.com/flashrt-project/FlashRT"
+      }
+    },
+    {
+      "id": "P088",
+      "title": "WAMJET: A Harness for World Action Model Acceleration",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Cache and buffer management",
+      "tags": [
+        "WAM",
+        "Cache Reuse",
+        "Acceleration"
+      ],
+      "topics": [
+        "3.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.03797",
+        "pdf": "https://arxiv.org/pdf/2610.03797",
+        "code": "https://github.com/liulixinkerry/WAMJET",
+        "project": "https://liulixinkerry.github.io/WAMJET/index.html"
+      }
+    },
+    {
+      "id": "P089",
+      "title": "Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Algorithm-hardware co-design",
+      "tags": [
+        "VLA",
+        "Speculative Inference",
+        "Hardware Co-design"
+      ],
+      "topics": [
+        "3.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.15636",
+        "pdf": "https://arxiv.org/pdf/2608.15636"
+      }
+    },
+    {
+      "id": "P090",
+      "title": "MCSched: Memory-Controller-Aware Scheduling for Embodied LLM Workloads on NVIDIA Jetson",
+      "year": 2026,
+      "venue": "APSys",
+      "stage": "Resource scheduling",
+      "tags": [
+        "Jetson",
+        "Memory Controller",
+        "Scheduling"
+      ],
+      "topics": [
+        "3.3.2"
+      ],
+      "links": {
+        "paper": "https://yunmingxiao.github.io/publication/26apsys-mcsched/"
+      }
+    },
+    {
+      "id": "P091",
+      "title": "DaDu-Corki: Algorithm-Architecture Co-Design for Embodied AI-powered Robotic Manipulation",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Heterogeneous coordination",
+      "tags": [
+        "Embodied AI",
+        "FPGA-GPU",
+        "Pipeline Overlap"
+      ],
+      "topics": [
+        "3.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2407.04292",
+        "pdf": "https://arxiv.org/pdf/2407.04292"
+      }
+    },
+    {
+      "id": "P092",
+      "title": "Tex3D: Objects as Attack Surfaces via Adversarial 3D Textures for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Physical attack evaluation",
+      "tags": [
+        "VLA",
+        "3D Texture",
+        "Physical Attack"
+      ],
+      "topics": [
+        "4.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.01618",
+        "pdf": "https://arxiv.org/pdf/2604.01618"
+      }
+    },
+    {
+      "id": "P093",
+      "title": "BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "stage": "Backdoor attack",
+      "tags": [
+        "VLA",
+        "Backdoor",
+        "Objective Decoupling"
+      ],
+      "topics": [
+        "4.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2505.16640",
+        "pdf": "https://arxiv.org/pdf/2505.16640"
+      }
+    },
+    {
+      "id": "P094",
+      "title": "TRAP: Hijacking VLA CoT-reasoning via adversarial patches",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Physical attack evaluation",
+      "tags": [
+        "VLA",
+        "CoT",
+        "Adversarial Patch"
+      ],
+      "topics": [
+        "4.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.23117",
+        "pdf": "https://arxiv.org/pdf/2603.23117"
+      }
+    },
+    {
+      "id": "P095",
+      "title": "BadWAM: When World-Action Models Dream Right but Act Wrong",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "World-action-model attack",
+      "tags": [
+        "WAM",
+        "Black-box Attack",
+        "Integrity"
+      ],
+      "topics": [
+        "4.1.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.15207",
+        "pdf": "https://arxiv.org/pdf/2607.15207"
+      }
+    },
+    {
+      "id": "P096",
+      "title": "THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation",
+      "year": 2024,
+      "venue": "RSS",
+      "stage": "Benchmark",
+      "tags": [
+        "Benchmark",
+        "Manipulation",
+        "Generalization"
+      ],
+      "topics": [
+        "4.1.2",
+        "5.1.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.15607/RSS.2024.XX.133",
+        "code": "https://github.com/robot-colosseum/robot-colosseum",
+        "project": "https://robot-colosseum.github.io/"
+      }
+    },
+    {
+      "id": "P097",
+      "title": "DynamicVLA: A vision-language-action model for dynamic object manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Dynamic manipulation",
+      "tags": [
+        "VLA",
+        "Dynamic Manipulation",
+        "Inference Delay"
+      ],
+      "topics": [
+        "4.1.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2601.22153",
+        "pdf": "https://arxiv.org/pdf/2601.22153",
+        "code": "https://github.com/hzxie/DynamicVLA",
+        "project": "https://www.infinitescript.com/project/dynamic-vla/"
+      }
+    },
+    {
+      "id": "P098",
+      "title": "PREFAIL: Identifying Precursors to Failures in Robotic Lift-and-Place Tasks to Improve Task Execution Performance",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Hazard prediction and intervention",
+      "tags": [
+        "Manipulation",
+        "Failure Prediction",
+        "Motion Adaptation"
+      ],
+      "topics": [
+        "4.1.2",
+        "4.2.2",
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.16921",
+        "pdf": "https://arxiv.org/pdf/2607.16921",
+        "code": "https://github.com/zshanggu/PREFAIL",
+        "project": "https://zshanggu.github.io/zeyu-prefail/"
+      }
+    },
+    {
+      "id": "P099",
+      "title": "Self-Adaptive VLA for Robust Robot Deployment",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Deployment adaptation",
+      "tags": [
+        "VLA",
+        "Multimodal History",
+        "Deployment Adaptation"
+      ],
+      "topics": [
+        "4.1.2",
+        "4.2.3",
+        "4.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.30092",
+        "pdf": "https://arxiv.org/pdf/2609.30092",
+        "project": "https://icefoxzhx.github.io/self-adaptive-vla"
+      }
+    },
+    {
+      "id": "P100",
+      "title": "ME-AD: Progressive Robotics Anomaly Detection Dataset",
+      "year": 2026,
+      "venue": "Zenodo",
+      "stage": "Dataset",
+      "tags": [
+        "Dataset",
+        "Anomaly Detection",
+        "Actuator Wear"
+      ],
+      "topics": [
+        "4.1.2",
+        "5.1.5"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.5281/zenodo.20817531"
+      }
+    },
+    {
+      "id": "P101",
+      "title": "Test-Time Adaptation of Manipulation Policies Under Actuator Degradation",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Test-time actuator adaptation",
+      "tags": [
+        "Manipulation",
+        "Test-time Adaptation",
+        "Actuator Degradation"
+      ],
+      "topics": [
+        "4.1.2",
+        "4.2.3",
+        "4.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.36182",
+        "pdf": "https://arxiv.org/pdf/2609.36182",
+        "code": "https://github.com/somsagar07/TeAR-Telemetry-Aware-Action-Rectification"
+      }
+    },
+    {
+      "id": "P102",
+      "title": "Uncovering Vulnerability of Vision-Language-Action Models under Joint-Level Physical Faults",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Physical-fault assessment and compensation",
+      "tags": [
+        "VLA",
+        "Joint Fault",
+        "Compensation"
+      ],
+      "topics": [
+        "4.1.2",
+        "4.2.3",
+        "4.3.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.10501",
+        "pdf": "https://arxiv.org/pdf/2606.10501"
+      }
+    },
+    {
+      "id": "P103",
+      "title": "Unpacking failure modes of generative policies: Runtime monitoring of consistency and progress",
+      "year": 2024,
+      "venue": "CoRL",
+      "stage": "Runtime progress monitoring",
+      "tags": [
+        "Generative Policy",
+        "Progress Monitoring",
+        "Action Consistency"
+      ],
+      "topics": [
+        "4.1.3",
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.04640",
+        "pdf": "https://arxiv.org/pdf/2410.04640",
+        "code": "https://github.com/agiachris/sentinel",
+        "project": "https://sites.google.com/stanford.edu/sentinel"
+      }
+    },
+    {
+      "id": "P104",
+      "title": "Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Long-horizon task execution",
+      "tags": [
+        "Manipulation",
+        "Long-horizon",
+        "Transition Memory"
+      ],
+      "topics": [
+        "4.1.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.16889",
+        "pdf": "https://arxiv.org/pdf/2608.16889"
+      }
+    },
+    {
+      "id": "P105",
+      "title": "DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment",
+      "year": 2024,
+      "venue": "IROS",
+      "stage": "Monitoring and replanning",
+      "tags": [
+        "LLM Planner",
+        "Execution Monitoring",
+        "Replanning"
+      ],
+      "topics": [
+        "4.1.3",
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://doi.org/10.1109/IROS58592.2024.10802284",
+        "project": "https://sites.google.com/view/doremi-paper"
+      }
+    },
+    {
+      "id": "P106",
+      "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Adaptive horizon and replanning",
+      "tags": [
+        "WAM",
+        "Adaptive Execution",
+        "Replanning"
+      ],
+      "topics": [
+        "4.1.3",
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.06222",
+        "pdf": "https://arxiv.org/pdf/2605.06222"
+      }
+    },
+    {
+      "id": "P107",
+      "title": "Detecting Perception-Based Attacks using Visual Odometry: Inconsistency Modeling and Checking on Robotic States",
+      "year": 2025,
+      "venue": "ICRA",
+      "stage": "Physical-state consistency checking",
+      "tags": [
+        "Visual Odometry",
+        "Perception Attack",
+        "State Consistency"
+      ],
+      "topics": [
+        "4.2.1"
+      ],
+      "links": {
+        "paper": "https://ieeexplore.ieee.org/abstract/document/11127598"
+      }
+    },
+    {
+      "id": "P108",
+      "title": "Attacking the Trusted Imagination: Oracle-Level Integrity Attacks on Imagine-then-Act World Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Attack detection and evaluation",
+      "tags": [
+        "WAM",
+        "World Model",
+        "Oracle"
+      ],
+      "topics": [
+        "4.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.22966",
+        "pdf": "https://arxiv.org/pdf/2606.22966"
+      }
+    },
+    {
+      "id": "P109",
+      "title": "PROTEA: Securing Robot Task Planning and Execution",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Planning and execution protection",
+      "tags": [
+        "LLM Robot",
+        "Task Planning",
+        "Runtime Protection"
+      ],
+      "topics": [
+        "4.2.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2601.07186",
+        "pdf": "https://arxiv.org/pdf/2601.07186",
+        "code": "https://github.com/PROTEA-Secure/defense_protea",
+        "project": "https://protea-secure.github.io/PROTEA/"
+      }
+    },
+    {
+      "id": "P110",
+      "title": "CertVLA: Certified Defense against Physical Visual Attacks for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Action certification",
+      "tags": [
+        "VLA",
+        "Physical Attack",
+        "Certified Defense"
+      ],
+      "topics": [
+        "4.2.1",
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.20791",
+        "pdf": "https://arxiv.org/pdf/2608.20791"
+      }
+    },
+    {
+      "id": "P111",
+      "title": "Active Defense Against False Data Injection Attacks in Robotic Manipulators",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Attack-aware control",
+      "tags": [
+        "Manipulator",
+        "False Data Injection",
+        "Active Defense"
+      ],
+      "topics": [
+        "4.2.1",
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.17950",
+        "pdf": "https://arxiv.org/pdf/2605.17950"
+      }
+    },
+    {
+      "id": "P112",
+      "title": "TrustVLA: Mechanism-Guided Inference-Time Defense Against Vision-Language-Action Backdoors",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Inference-time defense",
+      "tags": [
+        "VLA",
+        "Backdoor Defense",
+        "Inference-time"
+      ],
+      "topics": [
+        "4.2.1",
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.12571",
+        "pdf": "https://arxiv.org/pdf/2607.12571"
+      }
+    },
+    {
+      "id": "P113",
+      "title": "Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection",
+      "year": 2025,
+      "venue": "CVPR",
+      "stage": "Constraint monitoring",
+      "tags": [
+        "VLM",
+        "Temporal Constraint",
+        "Failure Monitoring"
+      ],
+      "topics": [
+        "4.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2412.04455",
+        "pdf": "https://arxiv.org/pdf/2412.04455",
+        "project": "https://zhoues.github.io/Code-as-Monitor/"
+      }
+    },
+    {
+      "id": "P114",
+      "title": "RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Interaction anomaly detection",
+      "tags": [
+        "Manipulation",
+        "Normalizing Flow",
+        "Anomaly Detection"
+      ],
+      "topics": [
+        "4.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.11106",
+        "pdf": "https://arxiv.org/pdf/2603.11106",
+        "project": "https://heikaishuizz.github.io/RC-NF/"
+      }
+    },
+    {
+      "id": "P115",
+      "title": "Action Conditioned Tactile Prediction: case study on slip prediction",
+      "year": 2022,
+      "venue": "RSS",
+      "stage": "Tactile hazard prediction",
+      "tags": [
+        "Tactile Prediction",
+        "Slip Detection",
+        "Action Conditioning"
+      ],
+      "topics": [
+        "4.2.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2205.09430",
+        "pdf": "https://arxiv.org/pdf/2205.09430",
+        "code": "https://github.com/imanlab/action_conditioned_tactile_prediction"
+      }
+    },
+    {
+      "id": "P116",
+      "title": "Learning Safe-Stoppability Monitors for Humanoid Robots",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Safe-stopping assessment",
+      "tags": [
+        "Humanoid",
+        "Safe Stopping",
+        "Risk Prediction"
+      ],
+      "topics": [
+        "4.2.2",
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2603.22703",
+        "pdf": "https://arxiv.org/pdf/2603.22703",
+        "project": "https://intelligent-control-lab.github.io/humanoid_stoppability/"
+      }
+    },
+    {
+      "id": "P117",
+      "title": "A vision-language-action-critic model for robotic real-world reinforcement learning",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Progress assessment",
+      "tags": [
+        "VLA",
+        "Critic",
+        "Progress Assessment"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2509.15937",
+        "pdf": "https://arxiv.org/pdf/2509.15937",
+        "code": "https://github.com/Sage-PhysicalAI/VLAC",
+        "project": "https://vlac.intern-ai.org.cn/"
+      }
+    },
+    {
+      "id": "P118",
+      "title": "ActProbe: Action-Space Probe for Early Failure Detection of Generative Robot Policies",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Early failure detection",
+      "tags": [
+        "Generative Policy",
+        "Action Space",
+        "Failure Detection"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.08508",
+        "pdf": "https://arxiv.org/pdf/2606.08508",
+        "code": "https://github.com/air-embodied-brain/actprobe",
+        "project": "https://air-embodied-brain.github.io/actprobe"
+      }
+    },
+    {
+      "id": "P119",
+      "title": "SAFE: Multitask Failure Detection for Vision-Language-Action Models",
+      "year": 2025,
+      "venue": "NeurIPS",
+      "stage": "Multitask failure detection",
+      "tags": [
+        "VLA",
+        "Hidden Feature",
+        "Conformal"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2506.09937",
+        "pdf": "https://arxiv.org/pdf/2506.09937",
+        "code": "https://github.com/vla-safe/SAFE",
+        "project": "https://vla-safe.github.io/"
+      }
+    },
+    {
+      "id": "P120",
+      "title": "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Runtime trajectory monitoring",
+      "tags": [
+        "VLA",
+        "Trajectory Monitoring",
+        "Failure Localization"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.30834",
+        "pdf": "https://arxiv.org/pdf/2605.30834",
+        "project": "https://seongheon-96.github.io/hide_and_seek_site/"
+      }
+    },
+    {
+      "id": "P121",
+      "title": "Can we detect failures without failure data? uncertainty-aware runtime failure detection for imitation learning policies",
+      "year": 2025,
+      "venue": "RSS",
+      "stage": "Failure detection",
+      "tags": [
+        "Imitation Learning",
+        "Uncertainty",
+        "Failure Detection"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2503.08558",
+        "pdf": "https://arxiv.org/pdf/2503.08558",
+        "code": "https://github.com/CXU-TRI/FAIL-Detect",
+        "project": "https://cxu-tri.github.io/FAIL-Detect-Website/"
+      }
+    },
+    {
+      "id": "P122",
+      "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Long-horizon failure prediction",
+      "tags": [
+        "World Model",
+        "Long-horizon",
+        "Conformal"
+      ],
+      "topics": [
+        "4.2.4"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2606.23085",
+        "pdf": "https://arxiv.org/pdf/2606.23085",
+        "project": "https://haoranzhangumich.github.io/Forsight_web/"
+      }
+    },
+    {
+      "id": "P123",
+      "title": "FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Temporal failure localization",
+      "tags": [
+        "VLA",
+        "Failure Localization",
+        "Limited Supervision"
+      ],
+      "topics": [
+        "4.2.4",
+        "4.4.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.04277",
+        "pdf": "https://arxiv.org/pdf/2609.04277"
+      }
+    },
+    {
+      "id": "P124",
+      "title": "AHA: A vision-language-model for detecting and reasoning over failures in robotic manipulation",
+      "year": 2024,
+      "venue": "arXiv",
+      "stage": "Failure detection and explanation",
+      "tags": [
+        "VLM",
+        "Failure Detection",
+        "Explanation"
+      ],
+      "topics": [
+        "4.2.4",
+        "4.4.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2410.00371",
+        "pdf": "https://arxiv.org/pdf/2410.00371",
+        "code": "https://github.com/NVlabs/AHA",
+        "project": "https://aha-vlm.github.io/"
+      }
+    },
+    {
+      "id": "P125",
+      "title": "JailWAM: Jailbreaking World Action Models in Robot Control",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Closed-loop attack evaluation",
+      "tags": [
+        "WAM",
+        "Jailbreak",
+        "Physical Risk"
+      ],
+      "topics": [
+        "4.3.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2604.05498",
+        "pdf": "https://arxiv.org/pdf/2604.05498"
+      }
+    },
+    {
+      "id": "P126",
+      "title": "Control Barrier Function Based Quadratic Programs for Safety Critical Systems",
+      "year": 2017,
+      "venue": "IEEE TAC",
+      "stage": "Safety filtering",
+      "tags": [
+        "Control Barrier Function",
+        "Quadratic Program",
+        "Safety Filter"
+      ],
+      "topics": [
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/1609.06408",
+        "pdf": "https://arxiv.org/pdf/1609.06408"
+      }
+    },
+    {
+      "id": "P127",
+      "title": "Vlsa: Vision-language-action models with plug-and-play safety constraint layer",
+      "year": 2026,
+      "venue": "IROS",
+      "stage": "Safety constraint layer",
+      "tags": [
+        "VLA",
+        "Safety Constraint",
+        "Action Filter"
+      ],
+      "topics": [
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.11891",
+        "pdf": "https://arxiv.org/pdf/2512.11891",
+        "code": "https://github.com/THU-RCSCT/vlsa-aegis",
+        "project": "https://vlsa-aegis.github.io/"
+      }
+    },
+    {
+      "id": "P128",
+      "title": "STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Temporal-specification monitoring",
+      "tags": [
+        "VLM",
+        "Signal Temporal Logic",
+        "Replanning"
+      ],
+      "topics": [
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2607.18580",
+        "pdf": "https://arxiv.org/pdf/2607.18580"
+      }
+    },
+    {
+      "id": "P129",
+      "title": "CompliantVLA-adaptor: VLM-guided variable impedance action for safe contact-rich manipulation",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Contact adaptation",
+      "tags": [
+        "VLA",
+        "Variable Impedance",
+        "Contact Safety"
+      ],
+      "topics": [
+        "4.3.2"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2601.15541",
+        "pdf": "https://arxiv.org/pdf/2601.15541",
+        "project": "https://sites.google.com/view/compliantvla"
+      }
+    },
+    {
+      "id": "P130",
+      "title": "VLA-Arena: An open-source framework for benchmarking vision-language-action models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Benchmark",
+      "tags": [
+        "Benchmark",
+        "VLA",
+        "Safety Cost"
+      ],
+      "topics": [
+        "4.3.2",
+        "5.1.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2512.22539",
+        "pdf": "https://arxiv.org/pdf/2512.22539",
+        "code": "https://github.com/PKU-Alignment/VLA-Arena",
+        "project": "https://vla-arena.github.io/"
+      }
+    },
+    {
+      "id": "P131",
+      "title": "Failing Gracefully: Mitigating Impact of Inevitable Robot Failures",
+      "year": 2026,
+      "venue": "ICRA",
+      "stage": "Fault mitigation and benchmark",
+      "tags": [
+        "Benchmark",
+        "Physical Fault",
+        "Failure Mitigation"
+      ],
+      "topics": [
+        "4.3.3",
+        "5.1.5"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.05313",
+        "pdf": "https://people.cs.gmu.edu/~xiao/papers/failure_mitigation.pdf",
+        "code": "https://github.com/ducmngx/FailBench"
+      }
+    },
+    {
+      "id": "P132",
+      "title": "RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning",
+      "year": 2025,
+      "venue": "ICRA",
+      "stage": "Language-guided recovery",
+      "tags": [
+        "Imitation Learning",
+        "Language Guidance",
+        "Failure Recovery"
+      ],
+      "topics": [
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2409.14674",
+        "pdf": "https://arxiv.org/pdf/2409.14674",
+        "code": "https://github.com/sled-group/RACER",
+        "project": "https://rich-language-failure-recovery.github.io/"
+      }
+    },
+    {
+      "id": "P133",
+      "title": "FailSafe: Reasoning and recovery from failures in vision-language-action models",
+      "year": 2025,
+      "venue": "arXiv",
+      "stage": "Recovery policy learning",
+      "tags": [
+        "VLA",
+        "Failure Recovery",
+        "Policy Learning"
+      ],
+      "topics": [
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2510.01642",
+        "pdf": "https://arxiv.org/pdf/2510.01642",
+        "project": "https://jimntu.github.io/FailSafe"
+      }
+    },
+    {
+      "id": "P134",
+      "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+      "year": 2026,
+      "venue": "CVPR",
+      "stage": "Retry and object reset",
+      "tags": [
+        "VLA",
+        "Failure Monitoring",
+        "Recovery"
+      ],
+      "topics": [
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2608.26645",
+        "pdf": "https://arxiv.org/pdf/2608.26645"
+      }
+    },
+    {
+      "id": "P135",
+      "title": "CycleVLA: Proactive self-correcting vision-language-action models via subtask backtracking and minimum bayes risk decoding",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Subtask backtracking",
+      "tags": [
+        "VLA",
+        "Backtracking",
+        "Self-correction"
+      ],
+      "topics": [
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2601.02295",
+        "pdf": "https://arxiv.org/pdf/2601.02295",
+        "code": "https://github.com/dannymcy/cyclevla_code",
+        "project": "https://dannymcy.github.io/cyclevla/"
+      }
+    },
+    {
+      "id": "P136",
+      "title": "Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections",
+      "year": 2024,
+      "venue": "ICRA",
+      "stage": "Feedback-guided replanning",
+      "tags": [
+        "Manipulation",
+        "Language Feedback",
+        "Retrieval"
+      ],
+      "topics": [
+        "4.4.1"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2311.10678",
+        "pdf": "https://arxiv.org/pdf/2311.10678",
+        "code": "https://github.com/Stanford-ILIAD/droc",
+        "project": "https://sites.google.com/stanford.edu/droc"
+      }
+    },
+    {
+      "id": "P137",
+      "title": "REBOOT: From Failure to Recovery-A Dataset and Benchmark for Precision Assembly",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Recovery dataset and benchmark",
+      "tags": [
+        "Dataset",
+        "Precision Assembly",
+        "Recovery Benchmark"
+      ],
+      "topics": [
+        "4.4.2",
+        "5.1.6"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.22591",
+        "pdf": "https://arxiv.org/pdf/2609.22591",
+        "code": "https://github.com/anon-robo-account/REBOOT",
+        "project": "https://nanayawoa.github.io/REBOOT/"
+      }
+    },
+    {
+      "id": "P138",
+      "title": "Can VLMs Diagnose and Recover from VLA Manipulation Faults?",
+      "year": 2026,
+      "venue": "ICML",
+      "stage": "Diagnosis and recovery benchmark",
+      "tags": [
+        "Benchmark",
+        "Fault Diagnosis",
+        "Recovery"
+      ],
+      "topics": [
+        "4.4.2",
+        "5.1.6"
+      ],
+      "links": {
+        "paper": "https://proceedings.mlr.press/v306/yan26r.html",
+        "pdf": "https://bowen-yan-research.github.io/assets/pdf/vla-fixbench.pdf",
+        "project": "https://kakigo.github.io/VLA-FixBench/"
+      }
+    }
+  ]
+}
