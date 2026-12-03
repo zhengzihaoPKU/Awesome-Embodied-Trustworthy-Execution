@@ -151,6 +151,36 @@
 
 具身系统持续运行在观测、推理、动作与物理反馈构成的闭环中：模型提出候选行为，运行时组织计算和动作释放，硬件提供实际算力与存储，物理交互产生运动及后续观测。攻击、环境变化、计算偏差或决策异常可能沿这一执行链跨层传播；局部加速的收益，也需要连同验证、等待和恢复开销一起评估。
 
+<a id="evaluation-evidence-at-a-glance"></a>
+**评测证据对照**
+
+根据[综述 Table 9](https://www.preprints.org/manuscript/202612.0221)整理，并补充推理性能剖析和延迟敏感性研究。
+
+| 研究问题 | 代表性资源 | 已报告的证据 | 跨层评测还需测量什么 |
+| --- | --- | --- | --- |
+| 推理延迟与整任务执行 | [VLA-Perf][eval-perf]、[VLALagBench][eval-lag] | 部署延迟、机器人等待时间，以及任务对推理延迟的敏感性 | 验证耗时、动作交接时序，以及包含恢复的整任务时间 |
+| 场景与观测变化下的鲁棒性 | [LIBERO-Plus][eval-plus]、[COLOSSEUM][eval-colosseum] | 受控变化下的任务鲁棒性 | 同等扰动下的监测提前量和保障开销 |
+| 指令理解与任务规划 | [LIBERO-CF][eval-cf]、[EmbodiedBench][eval-embodied] | 指令遵循和具身任务表现 | 验证开销、动作释放时序和物理结果 |
+| 安全约束 | [SafePlan-Bench][eval-safeplan]、[VLA-Arena][eval-arena] | 约束满足情况、任务结果与安全代价 | 和任务完成及约束满足情况对齐的推理与保障合计开销 |
+| 量化与运行时自适应 | [VLAQuantBench][eval-quant] | 固定输入下的偏差、闭环成功率和算子开销 | 验证、配置切换与恢复开销 |
+| 故障后果 | [FailBench][eval-fail] | 故障严重程度和碰撞结果 | 预警提前量、可实施的干预和响应开销 |
+| 故障诊断与恢复 | [REBOOT][eval-reboot]、[VLA-FixBench / FaultEval][eval-fix] | 分阶段恢复证据、故障诊断和修复结果 | 恢复了哪些任务前置条件、从检测到恢复执行的时间，以及计算和运动开销 |
+
+[完整对照表（14 项）](data/vla-deployment-benchmarks.md) · [CSV](data/vla-deployment-benchmarks.csv)
+
+[eval-perf]: https://arxiv.org/abs/2602.18397
+[eval-lag]: https://arxiv.org/abs/2611.03103
+[eval-plus]: https://arxiv.org/abs/2510.13626
+[eval-colosseum]: https://www.roboticsproceedings.org/rss20/p133.html
+[eval-cf]: https://arxiv.org/abs/2602.17659
+[eval-embodied]: https://proceedings.mlr.press/v267/yang25f.html
+[eval-safeplan]: https://arxiv.org/abs/2504.14650
+[eval-arena]: https://arxiv.org/abs/2512.22539
+[eval-quant]: https://arxiv.org/abs/2609.25376
+[eval-fail]: https://arxiv.org/abs/2608.05313
+[eval-reboot]: https://arxiv.org/abs/2609.22591
+[eval-fix]: https://proceedings.mlr.press/v306/yan26r.html
+
 <a id="literature-taxonomy"></a>
 ### 文献分类图
 
@@ -649,6 +679,8 @@
 
 <a id="evaluation-and-benchmarks"></a>
 ## 📊 5. 评测与基准
+
+[评测证据对照](#evaluation-evidence-at-a-glance)
 
 本节依据综述 Section IX、Table IX 及相关正文构建评测资源检索索引。基准与数据集按其可评测的对象组织；仅报告性能、时序或部署实验的工作单列为评测研究。
 

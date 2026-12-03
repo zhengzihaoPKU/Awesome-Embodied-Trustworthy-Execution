@@ -151,6 +151,36 @@ A curated literature catalog on **efficient and trustworthy embodied AI**, cover
 
 Embodied systems execute a continuing loop of observation, reasoning, action, and physical feedback: models propose behavior, runtimes organize computation and action release, hardware supplies processing and storage, and interaction produces motion and subsequent observations. Attacks, environmental change, computational deviations, and decision anomalies can propagate across this chain. Local acceleration must therefore be evaluated together with verification, waiting, and recovery costs.
 
+<a id="evaluation-evidence-at-a-glance"></a>
+**Evaluation evidence at a glance**
+
+Adapted from [Table 9 of the survey](https://www.preprints.org/manuscript/202612.0221), with additional studies on inference profiling and latency sensitivity.
+
+| Research question | Representative resources | Reported evidence | Additional measurements for cross-layer evaluation |
+| --- | --- | --- | --- |
+| Inference latency and task execution | [VLA-Perf][eval-perf], [VLALagBench][eval-lag] | Deployment latency, robot idle time, and task sensitivity to inference delay | Verification and action handoff timing, and task completion time including recovery |
+| Robustness to scene and observation shifts | [LIBERO-Plus][eval-plus], [COLOSSEUM][eval-colosseum] | Task robustness under controlled shifts | Monitor lead time and protection cost under matched disturbances |
+| Instruction grounding and planning | [LIBERO-CF][eval-cf], [EmbodiedBench][eval-embodied] | Instruction adherence and embodied task performance | Verification cost, action release timing, and physical outcomes |
+| Safety constraints | [SafePlan-Bench][eval-safeplan], [VLA-Arena][eval-arena] | Constraint satisfaction, task outcomes, and safety costs | Joint inference and assurance cost alongside task completion and constraint satisfaction |
+| Quantization and runtime adaptation | [VLAQuantBench][eval-quant] | Fixed-input deviations, closed-loop success, and kernel costs | Verification, configuration switching, and recovery overhead |
+| Fault consequences | [FailBench][eval-fail] | Failure severity and collision outcomes | Warning lead time, feasible interventions, and response cost |
+| Failure diagnosis and recovery | [REBOOT][eval-reboot], [VLA-FixBench / FaultEval][eval-fix] | Phase-level recovery evidence, fault diagnosis, and repair outcomes | Restored prerequisites, detection-to-resumption time, and compute and motion costs |
+
+[Full comparison of 14 resources](data/vla-deployment-benchmarks.md) · [CSV](data/vla-deployment-benchmarks.csv)
+
+[eval-perf]: https://arxiv.org/abs/2602.18397
+[eval-lag]: https://arxiv.org/abs/2611.03103
+[eval-plus]: https://arxiv.org/abs/2510.13626
+[eval-colosseum]: https://www.roboticsproceedings.org/rss20/p133.html
+[eval-cf]: https://arxiv.org/abs/2602.17659
+[eval-embodied]: https://proceedings.mlr.press/v267/yang25f.html
+[eval-safeplan]: https://arxiv.org/abs/2504.14650
+[eval-arena]: https://arxiv.org/abs/2512.22539
+[eval-quant]: https://arxiv.org/abs/2609.25376
+[eval-fail]: https://arxiv.org/abs/2608.05313
+[eval-reboot]: https://arxiv.org/abs/2609.22591
+[eval-fix]: https://proceedings.mlr.press/v306/yan26r.html
+
 <a id="literature-taxonomy"></a>
 ### Literature Taxonomy
 
@@ -649,6 +679,8 @@ Recovery evaluation asks which robot, object, or task conditions were restored a
 
 <a id="evaluation-and-benchmarks"></a>
 ## 📊 5. Evaluation and Benchmarks
+
+[Evaluation evidence at a glance](#evaluation-evidence-at-a-glance)
 
 This evaluation resource index draws on Section IX, Table IX, and related survey discussions. Benchmarks and datasets are grouped by evaluation focus; work that only reports performance, timing, or deployment experiments is listed separately as evaluation studies.
 
