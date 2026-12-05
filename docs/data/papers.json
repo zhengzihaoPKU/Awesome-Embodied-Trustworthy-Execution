@@ -3101,6 +3101,28 @@
         "pdf": "https://bowen-yan-research.github.io/assets/pdf/vla-fixbench.pdf",
         "project": "https://kakigo.github.io/VLA-FixBench/"
       }
+    },
+    {
+      "id": "P139",
+      "title": "LEASH: Stay Safe in Agentic Robotics",
+      "year": 2026,
+      "venue": "arXiv",
+      "stage": "Runtime safety harness and benchmark",
+      "tags": [
+        "Runtime Guardrail",
+        "Safety Benchmark",
+        "LLM Planner"
+      ],
+      "topics": [
+        "2.3.3",
+        "5.1.3"
+      ],
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.14115",
+        "pdf": "https://arxiv.org/pdf/2611.14115",
+        "code": "https://github.com/zhuqinfeng1999/LEASH",
+        "project": "https://zhuqinfeng1999.github.io/LEASH/"
+      }
     }
   ]
 }
