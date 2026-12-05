@@ -4,7 +4,7 @@
 
 ![具身智能的四层执行闭环，改编自配套综述图 2](assets/figures/trustworthy-execution-banner.png)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution?style=flat-square&logo=github)](https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/stargazers) ![Resources](https://img.shields.io/badge/Resources-138-2563EB?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-16A34A?style=flat-square)](CONTRIBUTING.md)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution?style=flat-square&logo=github)](https://github.com/zhengzihaoPKU/Awesome-Embodied-Trustworthy-Execution/stargazers) ![Resources](https://img.shields.io/badge/Resources-139-2563EB?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-16A34A?style=flat-square)](CONTRIBUTING.md)
 
 本仓库汇总**高效与可信具身智能**研究，涵盖视觉–语言–动作（VLA）模型和世界–动作模型（WAM）。文献依照综述的四层系统框架组织，重点关注[高效推理与部署](#efficiency-tradeoffs)、[运行时保障与安全验证](#runtime-systems)和[闭环评测与基准](#evaluation-and-benchmarks)。
 
@@ -456,6 +456,7 @@
 #### c) 候选验证与监督调度
 
 - <a id="p071"></a>**FastHarness**: Experience-Driven Review Scheduling for Vision-Language-Action Policies. (2026, arXiv) [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2610.31427) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/FastHarness/fast-harness)
+- <a id="p139"></a>**LEASH**: LEASH: Stay Safe in Agentic Robotics. (2026, arXiv) [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2611.14115) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zhuqinfeng1999/LEASH) [![Project](https://img.shields.io/badge/Project-007EC6?style=flat-square&logo=safari&logoColor=white)](https://zhuqinfeng1999.github.io/LEASH/)
 - **Pre-VLA**: Preemptive Runtime Verification for Reliable Vision-Language-Action and World-Model Rollouts. (2026, arXiv) [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2605.22446)
 - **RoboMonkey**: Scaling test-time sampling and verification for vision-language-action models. (2025, arXiv) [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2506.17811) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/robomonkey-vla/RoboMonkey) [![Project](https://img.shields.io/badge/Project-007EC6?style=flat-square&logo=safari&logoColor=white)](https://robomonkey-vla.github.io/)
 - **Spec-VLA**: Speculative Decoding for Vision-Language-Action Models with Relaxed Acceptance. (2025, EMNLP) [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://aclanthology.org/2025.emnlp-main.1367/) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PineTreeWss/SpecVLA)
@@ -711,6 +712,7 @@
 
 | Benchmark / Dataset | 评测重点 | Paper | Code / Dataset | Project |
 | --- | --- | --- | --- | --- |
+| **RoboRisk** | 基础模型规划器面对有害指令、不安全计划、执行中突发危险、注入与多轮记忆时的安全性 | [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2611.14115) | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zhuqinfeng1999/LEASH) | [![Project](https://img.shields.io/badge/Project-007EC6?style=flat-square&logo=safari&logoColor=white)](https://zhuqinfeng1999.github.io/LEASH/) |
 | **SafePlan-Bench** | 任务过程及终态安全约束 | [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2504.14650) | — | — |
 | **VLA-Arena** | 闭环任务表现与安全代价 | [![Paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/abs/2512.22539) | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PKU-Alignment/VLA-Arena) | [![Project](https://img.shields.io/badge/Project-007EC6?style=flat-square&logo=safari&logoColor=white)](https://vla-arena.github.io/) |
 
