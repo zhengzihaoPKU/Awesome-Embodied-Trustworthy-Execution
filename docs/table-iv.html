@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cross-Layer Evidence for Robot Execution | Survey Table IV</title>
+  <meta name="description" content="Compare seven studies on VLA inference, runtime assurance, action handoff, and closed-loop robot performance. Table IV marks direct measurements, proxy evidence, and gaps.">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/table-iv.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./"><span class="brand-symbol"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#route"></use></svg></span> Embodied AI Execution</a>
+      <a class="text-link" href="research-guide.html">Research Guide</a>
+    </div>
+  </header>
+  <main class="wrap section benchmark-page" id="main">
+    <header class="benchmark-intro">
+      <p class="kicker">Survey Table IV</p>
+      <h1>Cross-layer evidence for robot execution</h1>
+      <p>Seven representative studies show what is measured along the path from inference and verification to action handoff and physical task outcomes. The final column records the missing link for each study as identified in <cite>Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey</cite>.</p>
+      <div class="guide-actions">
+        <a class="button primary" href="data/table-iv-cross-layer-audit.csv" download><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#download"></use></svg> Download CSV</a>
+        <a class="button" href="data/survey-author-manuscript.pdf#page=11">Table IV in the author PDF</a>
+        <a class="button" href="research-guide.html#cite">View BibTeX</a>
+      </div>
+    </header>
+
+    <section class="benchmark-comparison" aria-labelledby="table-iv-heading">
+      <h2 id="table-iv-heading">What each study measured</h2>
+      <p id="table-iv-legend" class="audit-legend"><span><b class="audit-status" data-evidence="direct">D</b> Direct measurement</span><span><b class="audit-status" data-evidence="proxy">P</b> Proxy evidence</span><span><b class="audit-status" data-evidence="unreported">–</b> Unreported</span></p>
+      <div class="benchmark-scroll" role="region" aria-labelledby="table-iv-heading" tabindex="0">
+        <table class="benchmark-table audit-table" aria-describedby="table-iv-legend">
+          <caption class="sr-only">Empirical evidence linking execution workload, action delivery, and closed-loop task outcomes</caption>
+          <thead>
+            <tr><th scope="col">Study</th><th scope="col">Comparison</th><th scope="col">Measured workload and co-runners</th><th scope="col">Action timing</th><th scope="col">Closed-loop outcome</th><th scope="col">Missing cross-layer link</th></tr>
+          </thead>
+          <tbody>
+            <tr id="vlaquantbench">
+              <th scope="row"><a href="https://arxiv.org/abs/2609.25376">VLAQuantBench</a> <span class="audit-ref">[11]</span></th>
+              <td>Precision recipes with simulated end-to-end quantization and a separate real-kernel profile of one backbone.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Real-kernel peak memory with no co-runner.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Control-call and full-inference time.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Task success in simulation and on a robot.</td>
+              <td>Same-configuration latency and success across backbones, plus handoff switch cost.</td>
+            </tr>
+            <tr id="rtc">
+              <th scope="row"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf">RTC</a> <span class="audit-ref">[17]</span></th>
+              <td>Synchronous versus asynchronous chunking under controlled inference delays.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Model and network latency with injected delay and no assurance work.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Inference-wait pauses. <b class="audit-status" data-evidence="unreported">–</b> Controller handoff timing is unreported.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Robot progress and throughput over time, including policy retries.</td>
+              <td>Handoff with checks and contention, plus separate retry time.</td>
+            </tr>
+            <tr id="robomonkey">
+              <th scope="row"><a href="https://proceedings.mlr.press/v305/kwok25a.html">RoboMonkey</a> <span class="audit-ref">[62]</span></th>
+              <td>Base policies versus generate-and-verify variants in simulation and robot trials.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Sampling and verification latency on one GPU with no other co-runner.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Robot decision rate.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Manipulation success. Simulation and latency measurements used different GPUs.</td>
+              <td>Observation age and handoff with verification.</td>
+            </tr>
+            <tr id="save">
+              <th scope="row"><a href="https://www.usenix.org/conference/atc25/presentation/zheng">SAVE</a> <span class="audit-ref">[10]</span></th>
+              <td>Protected versus unmodified inference. Fault-free latency and accuracy under simulated memory bit flips.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Inference and asynchronous CPU checks. Fault-free latency.</td>
+              <td><b class="audit-status" data-evidence="unreported">–</b> Unreported</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Accuracy and output-action reachability for decision and embodied models.</td>
+              <td>Recovery time on the action-release path.</td>
+            </tr>
+            <tr id="mcsched">
+              <th scope="row"><a href="https://sands.kaust.edu.sa/publication/mcsched-apsys26/">MCSched</a> <span class="audit-ref">[96]</span></th>
+              <td>Emulated ROS sensor callbacks and LLM inference on one Jetson with or without gating.</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> LLM inference and ROS sensor callbacks. Latency and throughput under shared-memory contention.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Camera and point-cloud callback deadline misses, upstream of action.</td>
+              <td><b class="audit-status" data-evidence="unreported">–</b> Unreported</td>
+              <td>Action delivery and task progress.</td>
+            </tr>
+            <tr id="ffdc">
+              <th scope="row"><a href="https://arxiv.org/abs/2605.06222">FFDC</a> <span class="audit-ref">[111]</span></th>
+              <td>Fixed 64-step execution versus feedback-driven replanning without multi-horizon training.</td>
+              <td><b class="audit-status" data-evidence="proxy">P</b> Mean WAM planning calls increased from 1.94 to 2.31.</td>
+              <td><b class="audit-status" data-evidence="unreported">–</b> Unreported</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Task success and mean completion time.</td>
+              <td>Internal state attribution, plus precision or verification adaptation.</td>
+            </tr>
+            <tr id="flare">
+              <th scope="row"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html">FLARE</a> <span class="audit-ref">[22]</span></th>
+              <td>Retry-trained, reset-only, and combined variants in simulation. Full versus base policy on a robot.</td>
+              <td><b class="audit-status" data-evidence="unreported">–</b> Unreported</td>
+              <td><b class="audit-status" data-evidence="unreported">–</b> Unreported</td>
+              <td><b class="audit-status" data-evidence="direct">D</b> Simulation and robot task success. Simulated reset-skill success.</td>
+              <td>Detection-to-resumption time and full-episode time under matched faults.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="topic-reference">RTC pairs inference-wait pauses with task progress. FFDC reports planning-call counts alongside task success and completion time.</p>
+      <p class="topic-citation"><strong>Cite Zheng et al. (2026)</strong> for this cross-study audit. The study names link to the original work. <a href="https://doi.org/10.20944/preprints202612.0221.v1">Survey DOI</a> · <a href="data/survey-author-manuscript.pdf#page=10">Audit scope in §IV-D</a></p>
+    </section>
+  </main>
+</body>
+</html>
