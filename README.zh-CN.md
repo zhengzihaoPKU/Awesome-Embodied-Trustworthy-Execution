@@ -8,7 +8,7 @@
 
 本仓库汇总**高效与可信具身智能**研究，涵盖视觉–语言–动作（VLA）模型和世界–动作模型（WAM）。文献依照综述的四层系统框架组织，重点关注[高效推理与部署](#efficiency-tradeoffs)、[运行时保障与安全验证](#runtime-systems)和[闭环评测与基准](#evaluation-and-benchmarks)。
 
-📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [作者稿 PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [综述主页](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+📄 **配套综述：** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [作者稿 PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=LyL_d1YAAAAJ&citation_for_view=LyL_d1YAAAAJ:eQOLeE2rZwMC) · [综述主页](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
 
 [研究问题索引](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/research-guide.html)把模型压缩、实时与边缘推理、软硬件协同、机器人安全、世界模型、故障恢复和闭环评测中的问题对应到综述的具体章节和图表。
 
@@ -769,16 +769,17 @@
 ```bibtex
 @misc{zheng2026efficient,
   title        = {Efficient and Trustworthy Execution of Embodied {AI}: A Cross-Layer Systems Survey},
-  author       = {Zihao Zheng and Hangyu Cao and Zhihao Mao and Zhehan You and Haoran Yin and
-                  Xichang Wu and Hui Huang and Guanyuan Yu and Quanyou Li and Qichao Ma and
-                  Chenyue Li and Ziyun Zhang and Yulong Han and Zhaobo Zhang and Yunfan Yang and
-                  Xiaochang Zhang and Hao Ding and Ling Liang and Yuanchun Li and Guojie Luo and
-                  Donggang Cao and Xuanzhe Liu and Hong Mei and Xiang Chen},
+  author       = {Zheng, Zihao and Cao, Hangyu and Mao, Zhihao and You, Zhehan and Yin, Haoran
+                  and Wu, Xichang and Huang, Hui and Yu, Guanyuan and Li, Quanyou and Ma, Qichao
+                  and Li, Chenyue and Zhang, Ziyun and Han, Yulong and Zhang, Zhaobo and Yang,
+                  Yunfan and Zhang, Xiaochang and Ding, Hao and Liang, Ling and Li, Yuanchun and
+                  Luo, Guojie and Cao, Donggang and Liu, Xuanzhe and Mei, Hong and Chen, Xiang},
   year         = {2026},
   month        = dec,
   howpublished = {Preprints.org},
+  note         = {Preprint, version 1},
   doi          = {10.20944/preprints202612.0221.v1},
-  url          = {https://www.preprints.org/manuscript/202612.0221}
+  url          = {https://www.preprints.org/manuscript/202612.0221/v1}
 }
 ```
 

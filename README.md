@@ -8,7 +8,7 @@
 
 A curated literature catalog on **efficient and trustworthy embodied AI**, covering vision-language-action (VLA) models and world-action models (WAMs). The survey's four-layer framework connects [efficient inference and deployment](#efficiency-tradeoffs), [runtime assurance and safety verification](#runtime-systems), and [closed-loop evaluation and benchmarks](#evaluation-and-benchmarks).
 
-📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [Author PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [Project website](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
+📄 **Companion survey:** [*Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey*](https://www.preprints.org/manuscript/202612.0221) · [Author PDF](docs/data/survey-author-manuscript.pdf) · [BibTeX](#survey-citation) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=LyL_d1YAAAAJ&citation_for_view=LyL_d1YAAAAJ:eQOLeE2rZwMC) · [Project website](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/)
 
 The [research guide](https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/research-guide.html) maps questions about model compression, real-time and edge inference, hardware co-design, robot safety, world models, failure recovery, and closed-loop benchmarking to the relevant survey sections and figures.
 
@@ -769,16 +769,17 @@ Issues and pull requests are welcome for official resources, metadata correction
 ```bibtex
 @misc{zheng2026efficient,
   title        = {Efficient and Trustworthy Execution of Embodied {AI}: A Cross-Layer Systems Survey},
-  author       = {Zihao Zheng and Hangyu Cao and Zhihao Mao and Zhehan You and Haoran Yin and
-                  Xichang Wu and Hui Huang and Guanyuan Yu and Quanyou Li and Qichao Ma and
-                  Chenyue Li and Ziyun Zhang and Yulong Han and Zhaobo Zhang and Yunfan Yang and
-                  Xiaochang Zhang and Hao Ding and Ling Liang and Yuanchun Li and Guojie Luo and
-                  Donggang Cao and Xuanzhe Liu and Hong Mei and Xiang Chen},
+  author       = {Zheng, Zihao and Cao, Hangyu and Mao, Zhihao and You, Zhehan and Yin, Haoran
+                  and Wu, Xichang and Huang, Hui and Yu, Guanyuan and Li, Quanyou and Ma, Qichao
+                  and Li, Chenyue and Zhang, Ziyun and Han, Yulong and Zhang, Zhaobo and Yang,
+                  Yunfan and Zhang, Xiaochang and Ding, Hao and Liang, Ling and Li, Yuanchun and
+                  Luo, Guojie and Cao, Donggang and Liu, Xuanzhe and Mei, Hong and Chen, Xiang},
   year         = {2026},
   month        = dec,
   howpublished = {Preprints.org},
+  note         = {Preprint, version 1},
   doi          = {10.20944/preprints202612.0221.v1},
-  url          = {https://www.preprints.org/manuscript/202612.0221}
+  url          = {https://www.preprints.org/manuscript/202612.0221/v1}
 }
 ```
 
