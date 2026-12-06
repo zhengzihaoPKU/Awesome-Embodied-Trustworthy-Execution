@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find survey evidence for research on model compression, edge robotics, accelerator reliability, runtime assurance, world models, robot recovery, and closed-loop benchmarking.">
+  <meta name="description" content="Find survey evidence for robot safety, runtime assurance, and trustworthy embodied AI, from efficient VLA inference and action verification to real-robot evaluation and recovery.">
   <title>Research Questions and Survey Evidence | Embodied AI Execution</title>
   <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/research-guide.html">
   <link rel="stylesheet" href="site.css">
@@ -38,17 +38,17 @@
       <div class="guide-entries">
         <article class="guide-entry" id="quantization">
           <h3>Model compression, quantization, and mixed precision</h3>
-          <p>What should an embodied model compression study measure alongside latency and memory?</p>
-          <p>Use the survey’s joint treatment of precision, computation, and verification to motivate measuring action deviation and closed-loop outcomes. Approximation can change the action and the amount of checking or re-execution required before release. This gives experiments a reason to report all three costs under comparable task and safety conditions.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Survey §IV-B and Fig. 4</a> · <a href="data/survey-author-manuscript.pdf#page=11">Survey Table IV</a></p>
-          <p class="guide-study"><strong>Primary study.</strong> Under uncalibrated W4A4, VLAQuantBench reported 7.0% and 70.5% success for two π0.5 layer selections. The study also tested action fidelity on identical observations. <a href="https://arxiv.org/html/2609.25376">VLAQuantBench</a></p>
+          <p>How does VLA quantization affect action quality and closed-loop task success?</p>
+          <p>Quantization can reduce memory use while changing the action proposed from the same observation. The survey connects this change in numerical fidelity to the checks or retries it may trigger before action release. Compare action deviation on identical inputs, then measure task success, latency, and memory in the closed loop with the verification cost included.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Zheng et al. (2026), §IV-B and Fig. 4</a> · <a href="data/survey-author-manuscript.pdf#page=11">Table IV on what quantization studies measured</a></p>
+          <p class="guide-study"><strong>Primary study.</strong> On LIBERO-Spatial, two uncalibrated W4A4 choices within the π0.5 action head yielded 7.0% and 70.5% task success. Cite <a href="https://arxiv.org/html/2609.25376#S5.SS2">VLAQuantBench §5.2</a> for this benchmark result.</p>
         </article>
         <article class="guide-entry" id="end-to-end-latency">
           <h3>Real-time inference, action chunking, and edge–cloud deployment</h3>
-          <p>When does faster inference translate into faster robot tasks?</p>
-          <p>Use the cross-layer timing analysis to motivate measuring exposed wait at action handoff alongside model latency. Inference can overlap motion. Communication, verification, and retries can change the critical path. The survey compares these effects at the level of an action segment and a complete episode.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Survey Fig. 4(c)</a> · <a href="data/survey-author-manuscript.pdf#page=10">Survey §IV-D</a> · <a href="./#action-deadline">Interactive timing example</a></p>
-          <p class="guide-study"><strong>Primary study.</strong> RTC improved task throughput in the authors’ robot experiments even though model latency rose from 76 to 97 ms. Action chunking let computation overlap robot motion. <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf#page=7">Black et al., §4.2</a></p>
+          <p>Why can lower VLA inference latency fail to reduce real-robot task time?</p>
+          <p>Asynchronous action chunking can hide inference behind ongoing motion. A model speedup reduces task time only if it shortens a dependency that delays robot progress. Communication, verification, and retries can still govern when the next chunk reaches the controller. The survey explains why benchmarks should measure handoff waits and elapsed episode time alongside per-call inference latency.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Zheng et al. (2026), Fig. 4(c) on the action timeline</a> · <a href="data/survey-author-manuscript.pdf#page=10">§IV-D on task throughput</a> · <a href="./#action-deadline">Interactive timing example</a></p>
+          <p class="guide-study"><strong>Primary study.</strong> In the authors’ real-robot experiments, RTC improved task throughput while model latency rose from 76 to 97 ms relative to the baselines. Cite <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf#page=7">Black et al., §4.2</a> for that comparison.</p>
         </article>
         <article class="guide-entry" id="hardware-codesign">
           <h3>Hardware–software co-design and heterogeneous acceleration</h3>
@@ -71,22 +71,24 @@
       <div class="guide-entries">
         <article class="guide-entry" id="safety-intervention">
           <h3>Safety filters, runtime monitors, and intervention windows</h3>
-          <p>What measurements show that a correct warning can still change the physical outcome?</p>
-          <p>Use the survey’s link from runtime detection to physical intervention to motivate reporting warning lead time and response feasibility. Compare those quantities with the time needed to stop, switch controller, or replan under the stated constraints.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=15">Survey §VI-C and Fig. 6</a> · <a href="data/survey-author-manuscript.pdf#page=21">Survey §VIII-C</a></p>
-          <p class="guide-study"><strong>Primary study.</strong> Mestres et al. motivate a resource-aware safety filter by discussing cases in which a solver can miss its control update period. This supports measuring response time when evaluating a filter. <a href="https://polmestres.github.io/assets/publications/ExplicitCBF.pdf#page=1">Mestres et al., §1</a></p>
+          <p>How much warning lead time does a runtime safety monitor need to stop a robot?</p>
+          <p>A correct warning can protect the current motion only while the robot still has time to respond. The survey connects detection to the physical intervention window. For a protective stop, compare the time remaining when the warning becomes available with communication, control, and braking delays under the tested conditions. Report missed intervention windows alongside detection accuracy.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=19">Zheng et al. (2026), Fig. 8 on physical response windows</a> · <a href="data/survey-author-manuscript.pdf#page=20">§VIII-B on warning lead time</a> · <a href="data/survey-author-manuscript.pdf#page=21">§VIII-C on intervention and recovery</a></p>
+          <p class="guide-study"><strong>Primary study.</strong> <a href="https://polmestres.github.io/assets/publications/ExplicitCBF.pdf#page=1">Mestres et al., §1</a> discuss how solving a control barrier function quadratic program can exceed the available control update period and motivate a resource-aware safety filter.</p>
         </article>
         <article class="guide-entry" id="adaptive-verification">
           <h3>Risk-aware scheduling, adaptive inference, and selective verification</h3>
-          <p>How should an on-demand safety check or adaptive inference policy be compared with a fixed policy?</p>
-          <p>Use the survey to motivate treating precision, compute effort, and verification as a joint configuration. Compare fixed and adaptive settings under the same assurance targets, then report achieved compliance, extra checks or configuration switches, and complete task cost.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=10">Survey §IV-E</a> · <a href="data/survey-author-manuscript.pdf#page=22">Survey §IX-B</a> · <a href="evaluation.html#matched-comparison">Evaluation worksheet</a></p>
+          <p>How do you measure the overhead of selective action verification in a real-time VLA?</p>
+          <p>Sampling and verifying more candidates can improve action selection while using compute and memory needed by inference. The survey treats verification, precision, and compute effort as a joint configuration. Compare fixed and adaptive verification under the same required risk coverage, safety margins, and handoff deadlines. Measure shared-device resource use, extra checks and retries, missed handoffs, and achieved compliance.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=10">Zheng et al. (2026), §IV-C–E on shared-resource costs and adaptation</a> · <a href="data/survey-author-manuscript.pdf#page=15">Fig. 6(c) on the handoff budget</a> · <a href="data/survey-author-manuscript.pdf#page=22">§IX-B on matched comparison</a></p>
+          <p class="guide-study"><strong>Primary study.</strong> <a href="https://proceedings.mlr.press/v305/kwok25a.html">RoboMonkey</a> samples candidate actions and uses a learned verifier to select among them. The <a href="data/survey-author-manuscript.pdf#page=11">survey’s Table IV</a> identifies observation age and action handoff under verification load as measurements still needed for this comparison.</p>
         </article>
         <article class="guide-entry" id="observation-freshness">
           <h3>Observation freshness, state caching, and asynchronous control</h3>
-          <p>When can an observation or cached state become too stale for the action it supports?</p>
-          <p>Use the survey’s definition of currency to distinguish the age of information at action use from the duration of a model call. This supports reporting observation timestamps, reuse or refresh decisions, and handoff timing when judging the effect of a cache or a multi-rate control policy.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=6">Survey §III-A on currency</a> · <a href="data/survey-author-manuscript.pdf#page=15">Survey Fig. 6</a></p>
+          <p>How do you measure stale observations in asynchronous VLA control?</p>
+          <p>The survey calls this property <em>currency</em>. The camera frame or cached state must still describe the situation when the controller uses the action. Timestamp observation capture, action release, and controller handoff. Pair observation age at handoff with the state change relevant to that action, since a moving target or ongoing robot motion can make a short delay consequential.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=6">Zheng et al. (2026), §III-A on currency</a> · <a href="data/survey-author-manuscript.pdf#page=14">§VI-A on asynchronous handoff and state evolution</a> · <a href="data/survey-author-manuscript.pdf#page=15">Fig. 6(b) and §VI-B on observation age and drift</a></p>
+          <p class="guide-study"><strong>Primary study.</strong> <a href="https://arxiv.org/abs/2512.01031">VLASH</a> estimates the robot’s future proprioceptive state from the action chunk already in progress to align the next prediction with its execution time.</p>
         </article>
       </div>
     </section>
@@ -122,26 +124,27 @@
       <div class="guide-entries">
         <article class="guide-entry" id="closed-loop-benchmarks">
           <h3>Robot benchmarks and closed-loop evaluation</h3>
-          <p>How can a benchmark compare robot efficiency and safety at the same time?</p>
-          <p>Use the matched evaluation protocol to define common task conditions, target risk coverage, safety margins, and handoff deadlines. Report safety-constrained task completion by a common time limit and align resource measurements, violations, and recovery events across trials.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=22">Survey §IX-B–C and Fig. 9</a> · <a href="evaluation.html#matched-comparison">Evaluation worksheet</a></p>
-          <p class="guide-study"><strong>Primary study.</strong> VLA-Arena tests policies across task categories including safety and varies task difficulty. The survey’s matched-assurance protocol provides the additional controls for comparing fixed and adaptive execution. <a href="https://arxiv.org/abs/2512.22539">VLA-Arena</a></p>
+          <p>What should a real-robot benchmark report beyond task success and inference latency?</p>
+          <p>Log observation age, action handoff, verification, constraint violations, and recovery from the same rollout so the timing and resource costs can be tied to physical outcomes. For a comparison of fixed and adaptive execution, the survey proposes matching required risk coverage, safety margins, and handoff deadlines, then reporting the fraction of tasks completed within both the stated safety constraints and a common time limit.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=22">Zheng et al. (2026), §IX-B–C and Fig. 9 on matched evaluation and aligned traces</a> · <a href="data/survey-author-manuscript.pdf#page=23">Table IX on benchmark coverage</a> · <a href="evaluation.html#matched-comparison">Evaluation worksheet</a></p>
+          <p class="guide-study"><strong>Benchmark example.</strong> <a href="https://arxiv.org/abs/2512.22539">VLA-Arena</a> varies task difficulty and evaluates capabilities including safety. Cite Zheng et al. for the proposed protocol that links runtime measurements to the physical result of the same trial.</p>
         </article>
         <article class="guide-entry" id="sim-to-real-evidence">
           <h3>Sim-to-real validation and deployment evidence</h3>
-          <p>How should experiments connect simulator results and offline metrics to a physical deployment claim?</p>
-          <p>Use the survey’s evaluation dimensions to state which part of execution each benchmark measures. Pair offline or simulated outcomes with instrumented deployment traces when claiming physical response timing, constraint satisfaction, or safe recovery on a target platform.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=19">Survey §VIII-A and Fig. 8</a> · <a href="data/survey-author-manuscript.pdf#page=22">Survey §IX-B</a> · <a href="evaluation.html#benchmark-heading">Benchmark coverage</a></p>
+          <p>What evidence supports a real-robot safety claim after a VLA policy is tested in simulation?</p>
+          <p>Fixed-input tests isolate component behavior, and closed-loop simulation tests repeatable disturbances under stated contact assumptions. For claims about physical intervention or safe recovery, the survey calls for traces from the target robot that connect the warning, controller response, and realized motion. These traces show how communication jitter and contact dynamics affect whether the robot intervenes in time and stays within the reported safety limits.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=19">Zheng et al. (2026), Fig. 8 and §VIII-A on physical outcomes</a> · <a href="data/survey-author-manuscript.pdf#page=22">§IX-B on fixed-input, simulation, and real-robot evidence</a> · <a href="data/survey-author-manuscript.pdf#page=23">§IX-C on the scope of simulation evidence</a></p>
+          <p class="guide-study"><strong>Benchmark example.</strong> <a href="https://proceedings.mlr.press/v306/yan26r.html">VLA-FixBench and FaultEval</a> use static, dynamic, and real-robot settings to evaluate diagnosis and recovery from perception, planning, and control failures.</p>
         </article>
         <article class="guide-entry" id="trustworthy-ai-taxonomy">
           <h3>Trustworthy embodied AI taxonomy and related work</h3>
-          <p>How can related work organize failures and safeguards across the robot execution stack?</p>
-          <p>Use the survey’s four-layer framework and four execution properties to identify what a method checks and where its evidence is available. The properties distinguish provenance, computational fidelity, freshness at use, and suitability for task and safety constraints.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=4">Survey Fig. 2</a> · <a href="data/survey-author-manuscript.pdf#page=6">Survey §III-A</a> · <a href="./#survey-taxonomy">Fig. 3 taxonomy</a></p>
+          <p>How can a trustworthy embodied AI system be evaluated across the robot execution stack?</p>
+          <p>The survey identifies four execution properties with different evidence and deadlines. <em>Source</em> checks the provenance and authorization of inputs and components. <em>Fidelity</em> checks whether computation preserves the intended result. <em>Currency</em> checks whether information is still valid when the action uses it. <em>Suitability</em> checks whether an action fits the task and physical constraints. A correctly computed action can still rely on an outdated frame. Trace each property from model software through runtime and hardware to physical execution, where feedback can change the next computation and verification decisions.</p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=4">Zheng et al. (2026), Fig. 2 on the four-layer closed loop</a> · <a href="data/survey-author-manuscript.pdf#page=6">§III-A on the four execution properties</a> · <a href="data/survey-author-manuscript.pdf#page=7">Table III on evidence and deadlines</a> · <a href="./#survey-taxonomy">Fig. 3 literature taxonomy</a></p>
         </article>
       </div>
     </section>
-    <p class="guide-footer"><a href="./#cite">Cite the survey</a> for its framework, synthesis, or evaluation protocol. Follow the <a href="./#literature">literature catalog</a> for individual methods and empirical results.</p>
+    <p class="guide-footer"><a href="./#cite">Cite the survey</a> for its framework, synthesis, or evaluation protocol. <a href="https://doi.org/10.20944/preprints202612.0221.v1">DOI 10.20944/preprints202612.0221.v1</a>. Follow the <a href="./#literature">literature catalog</a> for individual methods and empirical results.</p>
   </main>
 </body>
 </html>
