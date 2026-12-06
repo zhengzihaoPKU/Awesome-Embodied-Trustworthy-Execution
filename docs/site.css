@@ -514,6 +514,7 @@ figcaption { font-size: .79rem; color: var(--muted); line-height: 1.5; padding: 
 .guide-entry .guide-study { margin-top: 11px; padding-top: 9px; border-top: 1px solid var(--line); font-size: .84rem; }
 .guide-study strong { color: var(--ink); }
 .guide-footer { margin-top: 24px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); }
+.guide-footer .citation-box { margin-top: 12px; }
 
 @media (max-width: 760px) {
   .survey-spotlight { grid-template-columns: 1fr; }
