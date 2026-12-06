@@ -47,7 +47,7 @@
           <h3>Real-time inference, action chunking, and edge–cloud deployment</h3>
           <p>Why can lower VLA inference latency fail to reduce real-robot task time?</p>
           <p>Asynchronous action chunking can hide inference behind ongoing motion. A model speedup reduces task time only if it shortens a dependency that delays robot progress. Communication, verification, and retries can still govern when the next chunk reaches the controller. The survey explains why benchmarks should measure handoff waits and elapsed episode time alongside per-call inference latency.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Zheng et al. (2026), Fig. 4(c) on the action timeline</a> · <a href="data/survey-author-manuscript.pdf#page=10">§IV-D on task throughput</a> · <a href="./#action-deadline">Interactive timing example</a></p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=9">Zheng et al. (2026), Fig. 4(c) on the action timeline</a> · <a href="data/survey-author-manuscript.pdf#page=10">§IV-D on task throughput</a> · <a href="./#action-deadline">Interactive timing example</a> · <a href="efficient-vla-inference.html">Inference latency and robot task time</a></p>
           <p class="guide-study"><strong>Primary study.</strong> In the authors’ real-robot experiments, RTC improved task throughput while model latency rose from 76 to 97 ms relative to the baselines. Cite <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf#page=7">Black et al., §4.2</a> for that comparison.</p>
         </article>
         <article class="guide-entry" id="hardware-codesign">
@@ -73,7 +73,7 @@
           <h3>Safety filters, runtime monitors, and intervention windows</h3>
           <p>How much warning lead time does a runtime safety monitor need to stop a robot?</p>
           <p>A correct warning can protect the current motion only while the robot still has time to respond. The survey connects detection to the physical intervention window. For a protective stop, compare the time remaining when the warning becomes available with communication, control, and braking delays under the tested conditions. Report missed intervention windows alongside detection accuracy.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=19">Zheng et al. (2026), Fig. 8 on physical response windows</a> · <a href="data/survey-author-manuscript.pdf#page=20">§VIII-B on warning lead time</a> · <a href="data/survey-author-manuscript.pdf#page=21">§VIII-C on intervention and recovery</a></p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=19">Zheng et al. (2026), Fig. 8 on physical response windows</a> · <a href="data/survey-author-manuscript.pdf#page=20">§VIII-B on warning lead time</a> · <a href="data/survey-author-manuscript.pdf#page=21">§VIII-C on intervention and recovery</a> · <a href="robot-safety.html">Robot safety monitoring and intervention</a></p>
           <p class="guide-study"><strong>Primary study.</strong> <a href="https://polmestres.github.io/assets/publications/ExplicitCBF.pdf#page=1">Mestres et al., §1</a> discuss how solving a control barrier function quadratic program can exceed the available control update period and motivate a resource-aware safety filter.</p>
         </article>
         <article class="guide-entry" id="adaptive-verification">
@@ -140,7 +140,7 @@
           <h3>Trustworthy embodied AI taxonomy and related work</h3>
           <p>How can a trustworthy embodied AI system be evaluated across the robot execution stack?</p>
           <p>The survey identifies four execution properties with different evidence and deadlines. <em>Source</em> checks the provenance and authorization of inputs and components. <em>Fidelity</em> checks whether computation preserves the intended result. <em>Currency</em> checks whether information is still valid when the action uses it. <em>Suitability</em> checks whether an action fits the task and physical constraints. A correctly computed action can still rely on an outdated frame. Trace each property from model software through runtime and hardware to physical execution, where feedback can change the next computation and verification decisions.</p>
-          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=4">Zheng et al. (2026), Fig. 2 on the four-layer closed loop</a> · <a href="data/survey-author-manuscript.pdf#page=6">§III-A on the four execution properties</a> · <a href="data/survey-author-manuscript.pdf#page=7">Table III on evidence and deadlines</a> · <a href="./#survey-taxonomy">Fig. 3 literature taxonomy</a></p>
+          <p class="guide-evidence"><a href="data/survey-author-manuscript.pdf#page=4">Zheng et al. (2026), Fig. 2 on the four-layer closed loop</a> · <a href="data/survey-author-manuscript.pdf#page=6">§III-A on the four execution properties</a> · <a href="data/survey-author-manuscript.pdf#page=7">Table III on evidence and deadlines</a> · <a href="./#survey-taxonomy">Fig. 3 literature taxonomy</a> · <a href="trustworthy-embodied-ai.html">Evidence for trustworthy embodied AI</a></p>
         </article>
       </div>
     </section>

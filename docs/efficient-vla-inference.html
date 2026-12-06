@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Efficient VLA Inference and Real-Robot Task Latency | Embodied AI Execution</title>
+  <meta name="description" content="When VLA inference speedups improve real-robot task latency, and how action chunking, quantization, verification, and retries affect end-to-end efficiency.">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/efficient-vla-inference.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./"><span class="brand-symbol"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#route"></use></svg></span> Embodied AI Execution</a>
+      <a class="text-link" href="research-guide.html#end-to-end-latency">Research Guide</a>
+    </div>
+  </header>
+  <main class="wrap section evidence-page efficiency-evidence" id="main">
+    <article>
+      <header class="topic-intro">
+        <p class="kicker">Efficient VLA inference</p>
+        <h1>When does faster VLA inference shorten real-robot tasks?</h1>
+        <p class="topic-answer">A model speedup reduces task time when it shortens work that delays robot progress. Asynchronous action chunking can overlap inference with motion, while verification, communication, and retries can still delay the next handoff. Compare per-call latency with handoff waits and full-episode outcomes under the same execution requirements.</p>
+        <div class="guide-actions">
+          <a class="button primary" href="#paper-evidence">See Fig. 4 and Table IV</a>
+          <a class="button" href="research-guide.html#cite">View BibTeX</a>
+        </div>
+      </header>
+
+      <section class="topic-section" id="paper-evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">The timing that determines task speed</h2>
+        <figure class="topic-figure">
+          <a href="assets/figures/survey-tradeoffs-v1.png" aria-label="Open full-size survey Fig. 4"><img src="assets/figures/survey-tradeoffs-v1.png" width="2064" height="1194" alt="Survey Fig. 4 showing precision, computation and verification choices, their evidence, and the timing of inference, checks and action handoff."></a>
+          <figcaption><a href="data/survey-author-manuscript.pdf#page=9">Survey Fig. 4</a> connects model acceleration and assurance costs to end-to-end task time. Panel (c) shows where action handoff and checks can expose or hide computation time.</figcaption>
+        </figure>
+        <dl class="topic-measures">
+          <div><dt>Inference and verification</dt><dd>Measure per-call latency, memory use, and time spent checking or regenerating candidates, including contention on shared compute.</dd></div>
+          <div><dt>Action delivery</dt><dd>Timestamp observation capture, release, and actual handoff. Report missed deadlines, waits, and observation age when actions reach the controller.</dd></div>
+          <div><dt>Complete episode</dt><dd>Compare task completion, elapsed time, violations, retries, and recovery under the same required assurance and timing conditions.</dd></div>
+        </dl>
+      </section>
+
+      <section class="topic-section" aria-labelledby="studies-title">
+        <h2 id="studies-title">What the cited studies measure</h2>
+        <ul class="topic-studies">
+          <li><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf#page=7">Black et al., Real-Time Chunking</a> reduced inference-wait pauses in robot trials even though per-call model latency rose from 76 to 97 ms relative to their baselines.</li>
+          <li><a href="https://arxiv.org/abs/2609.25376">VLAQuantBench</a> measures action deviation and closed-loop success across precision settings. Its real-kernel profiles on one tested backbone show that lower peak memory can come with longer full-inference latency.</li>
+          <li><a href="https://proceedings.mlr.press/v305/kwok25a.html">RoboMonkey</a> reports the cost of sampling and verifying multiple action candidates and measures manipulation success. Observation age under verification load is a separate measure identified in the survey’s audit.</li>
+        </ul>
+        <p class="topic-citation"><strong>Cite the survey</strong> for the link between local speedups, assurance overhead, action delivery, and task throughput. Its <a href="data/survey-author-manuscript.pdf#page=10">§IV-D</a> and <a href="data/survey-author-manuscript.pdf#page=11">Table IV</a> compare what the experiments measured across these stages. <a href="https://doi.org/10.20944/preprints202612.0221.v1">Zheng et al. (2026), DOI</a></p>
+      </section>
+    </article>
+    <nav class="topic-related" aria-label="Related evidence">
+      <a href="robot-safety.html">Robot safety monitoring</a>
+      <a href="trustworthy-embodied-ai.html">Trustworthy embodied AI</a>
+      <a href="evaluation.html#matched-comparison">Matched-assurance evaluation</a>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robot Safety Monitoring and Intervention Lead Time | Embodied AI Execution</title>
+  <meta name="description" content="How to evaluate robot safety monitors using warning lead time, controller response, and physical stopping feasibility. See the survey's Fig. 8 and supporting studies.">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/robot-safety.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./"><span class="brand-symbol"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#route"></use></svg></span> Embodied AI Execution</a>
+      <a class="text-link" href="research-guide.html#safety-intervention">Research Guide</a>
+    </div>
+  </header>
+  <main class="wrap section evidence-page safety-evidence" id="main">
+    <article>
+      <header class="topic-intro">
+        <p class="kicker">Robot safety and runtime assurance</p>
+        <h1>How much warning lead time does a robot safety monitor need?</h1>
+        <p class="topic-answer">At the time a warning becomes available, the robot must still have enough time to communicate the verdict, update the controller, and complete a feasible physical response. Detection accuracy answers whether the monitor recognized the hazard. An aligned execution trace shows whether the warning was early enough to change the outcome.</p>
+        <div class="guide-actions">
+          <a class="button primary" href="#paper-evidence">See Fig. 8 and Table VIII</a>
+          <a class="button" href="research-guide.html#cite">View BibTeX</a>
+        </div>
+      </header>
+
+      <section class="topic-section" id="paper-evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">From a warning to a physical response</h2>
+        <figure class="topic-figure">
+          <a href="assets/figures/survey-physical-v1.png" aria-label="Open full-size survey Fig. 8"><img src="assets/figures/survey-physical-v1.png" width="2312" height="1203" alt="Survey Fig. 8 showing robot monitoring, command correction, recovery, protective stopping and their response windows."></a>
+          <figcaption><a href="data/survey-author-manuscript.pdf#page=19">Survey Fig. 8</a> aligns physical feedback, controller updates, and protective stopping. The times shown are schematic. <a href="data/survey-author-manuscript.pdf#page=20">Table VIII and §VIII-B</a> compare the signals and the physical responses they support.</figcaption>
+        </figure>
+        <dl class="topic-measures">
+          <div><dt>Warning lead time</dt><dd>Record when the warning is available and the deadline by which the physical response must complete to satisfy the tested constraint.</dd></div>
+          <div><dt>Response latency</dt><dd>On the same clock, record warning delivery, the controller update, and completion of the physical response. Use the sensor timestamp to account for sensing and detection delay before the verdict.</dd></div>
+          <div><dt>Outcome and missed windows</dt><dd>Report whether the robot respected the stated constraint, including cases in which a correct verdict arrived after intervention was possible. Keep false alarms and missed detections visible alongside timing.</dd></div>
+        </dl>
+      </section>
+
+      <section class="topic-section" aria-labelledby="studies-title">
+        <h2 id="studies-title">What the cited studies measure</h2>
+        <ul class="topic-studies">
+          <li><a href="https://arxiv.org/abs/2603.22703">Sun et al., PRISM</a> study whether a fixed humanoid fallback controller can still stop safely from a given state. Cite this work for state-dependent stoppability.</li>
+          <li><a href="https://arxiv.org/abs/2512.10118">Mestres et al., resource-aware safety filters</a> address the computation required to update a control barrier function safety filter. Cite this work for the controller-side resource budget.</li>
+        </ul>
+        <p class="topic-citation"><strong>Cite the survey</strong> for the cross-layer link from warning availability to feasible physical intervention, or for evaluating both on an aligned trace. <a href="data/survey-author-manuscript.pdf#page=22">§IX-C and Fig. 9(c)</a> · <a href="https://doi.org/10.20944/preprints202612.0221.v1">Zheng et al. (2026), DOI</a></p>
+      </section>
+    </article>
+    <nav class="topic-related" aria-label="Related evidence">
+      <a href="trustworthy-embodied-ai.html">Trustworthy embodied AI</a>
+      <a href="efficient-vla-inference.html">Efficient VLA inference</a>
+      <a href="research-guide.html#sim-to-real-evidence">Simulation and real-robot evidence</a>
+    </nav>
+  </main>
+</body>
+</html>

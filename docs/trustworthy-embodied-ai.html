@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Evaluate Trustworthy Embodied AI | Embodied AI Execution</title>
+  <meta name="description" content="Evaluate trustworthy embodied AI across model software, runtime, computing hardware, and physical execution using four evidence properties from Fig. 2 and Table III.">
+  <link rel="canonical" href="https://zhengzihaopku.github.io/Awesome-Embodied-Trustworthy-Execution/trustworthy-embodied-ai.html">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./"><span class="brand-symbol"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/ui.svg#route"></use></svg></span> Embodied AI Execution</a>
+      <a class="text-link" href="research-guide.html#trustworthy-ai-taxonomy">Research Guide</a>
+    </div>
+  </header>
+  <main class="wrap section evidence-page trust-evidence" id="main">
+    <article>
+      <header class="topic-intro">
+        <p class="kicker">Trustworthy embodied AI</p>
+        <h1>What evidence makes an embodied AI system trustworthy?</h1>
+        <p class="topic-answer">Assess source, fidelity, currency, and suitability for the same action segment. A task can succeed even when a prior integrity issue remains unresolved, and a faithfully computed action can still use a stale observation. The survey traces where each type of evidence appears across model software, runtime, hardware, and physical execution, and when it can inform a decision.</p>
+        <div class="guide-actions">
+          <a class="button primary" href="#paper-evidence">See Fig. 2 and Table III</a>
+          <a class="button" href="research-guide.html#cite">View BibTeX</a>
+        </div>
+      </header>
+
+      <section class="topic-section" id="paper-evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">Four properties to check in one execution loop</h2>
+        <figure class="topic-figure">
+          <a href="assets/figures/survey-system-v1.png" aria-label="Open full-size survey Fig. 2"><img src="assets/figures/survey-system-v1.png" width="2148" height="1583" alt="Survey Fig. 2 showing the four layers, assurance demands, runtime decisions, hardware evidence and physical feedback to the next action."></a>
+          <figcaption><a href="data/survey-author-manuscript.pdf#page=4">Survey Fig. 2</a> shows the four-layer loop. Physical outcomes feed back into subsequent observation refresh, computation, and verification choices.</figcaption>
+        </figure>
+        <dl class="topic-measures" aria-label="Execution properties adapted from Table III">
+          <div><dt>Source</dt><dd>At admission, check provenance and permissions for the input or component being used.</dd></div>
+          <div><dt>Fidelity</dt><dd>During or after computation, compare values against a matched-input reference or an operator consistency check.</dd></div>
+          <div><dt>Currency</dt><dd>Before handoff, estimate observation age and anticipated state drift. At action use, check whether the assumed state still agrees with the physical state.</dd></div>
+          <div><dt>Suitability</dt><dd>Before release, assess the candidate against the instruction and physical constraints. During execution, observe task progress and whether the constraints hold.</dd></div>
+        </dl>
+        <p class="topic-reference">Adapted from <a href="data/survey-author-manuscript.pdf#page=6">§III-A</a> and <a href="data/survey-author-manuscript.pdf#page=7">Table III on evidence, timing, and assessment costs</a>.</p>
+      </section>
+
+      <section class="topic-section" aria-labelledby="studies-title">
+        <h2 id="studies-title">Examples of evidence at different points</h2>
+        <ul class="topic-studies">
+          <li><a href="https://arxiv.org/abs/2512.01031">VLASH</a> estimates the robot’s future proprioceptive state for asynchronous inference, addressing the gap between the observed state and the state at execution.</li>
+          <li><a href="https://proceedings.mlr.press/v305/kwok25a.html">RoboMonkey</a> uses a learned verifier to rank proposed actions before release. The survey distinguishes this candidate assessment from the evidence provided by realized task progress.</li>
+        </ul>
+        <p class="topic-citation"><strong>Cite the survey</strong> for the four-property framework and for tracing evidence availability, assurance cost, and physical feedback across the execution stack. <a href="https://doi.org/10.20944/preprints202612.0221.v1">Zheng et al. (2026), DOI</a></p>
+      </section>
+    </article>
+    <nav class="topic-related" aria-label="Related evidence">
+      <a href="robot-safety.html">Robot safety monitoring</a>
+      <a href="efficient-vla-inference.html">Efficient VLA inference</a>
+      <a href="research-guide.html#observation-freshness">Observation freshness and caching</a>
+    </nav>
+  </main>
+</body>
+</html>
